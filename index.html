@@ -1,0 +1,2951 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahan Ajar IPA Interaktif: Sistem Saraf pada Manusia (Kelas IX SMP / Fase D • Kurikulum Merdeka)</title>
+    <style>
+        /* =========================================================================
+           1. PALET WARNA INDIGO/BIRU SARAF, TEAL IMPULS LISTRIK & AKSEN AMBER
+           ========================================================================= */
+        :root {
+            --indigo-950: #0f172a;
+            --indigo-900: #1e3a8a;
+            --indigo-800: #1e40af;
+            --indigo-700: #1d4ed8;
+            --indigo-600: #2563eb;
+            --indigo-500: #3b82f6;
+            --indigo-100: #dbeafe;
+            --indigo-50: #eff6ff;
+            --indigo-border: #bfdbfe;
+
+            --teal-800: #115e59;
+            --teal-700: #0f766e;
+            --teal-600: #0d9488;
+            --teal-500: #14b8a6;
+            --teal-100: #ccfbf1;
+            --teal-50: #f0fdfa;
+            --teal-border: #99f6e4;
+
+            --amber-900: #78350f;
+            --amber-700: #b45309;
+            --amber-600: #d97706;
+            --amber-500: #f59e0b;
+            --amber-200: #fef08a;
+            --amber-100: #fef3c7;
+            --amber-50: #fffbeb;
+            --amber-border: #fde68a;
+
+            --slate-900: #0f172a;
+            --slate-700: #334155;
+            --slate-500: #64748b;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --slate-50: #f8fafc;
+
+            --danger-red: #dc2626;
+            --danger-light: #fef2f2;
+            --danger-border: #fecaca;
+
+            --card-white: #ffffff;
+            --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-sm: 0 4px 18px rgba(30, 58, 138, 0.06);
+            --shadow-md: 0 12px 28px rgba(13, 148, 136, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--slate-50);
+            background-image:
+                radial-gradient(circle at 8% 6%, rgba(37, 99, 235, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 92% 94%, rgba(13, 148, 136, 0.08) 0%, transparent 45%);
+            color: var(--slate-700);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        code, .mono {
+            font-family: var(--font-mono);
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* =========================================================================
+           2. HEADER PROFESIONAL NEUROBIOLOGI, IDENTITAS GURU & NAVIGASI 4 TAB
+           ========================================================================= */
+        header {
+            background: linear-gradient(125deg, #1e3a8a 0%, #2563eb 52%, #0d9488 100%);
+            color: #ffffff;
+            padding: 1.2rem 1rem 0.95rem;
+            box-shadow: 0 4px 22px rgba(30, 58, 138, 0.28);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.95rem;
+        }
+
+        .brand-icon {
+            width: 62px;
+            height: 62px;
+            border-radius: 16px;
+            background: rgba(239, 246, 255, 0.14);
+            border: 1.5px solid rgba(153, 246, 228, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: rgba(15, 23, 42, 0.45);
+            border: 1px solid rgba(153, 246, 228, 0.48);
+            color: #99f6e4;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            padding: 0.18rem 0.68rem;
+            border-radius: 999px;
+            margin-bottom: 0.3rem;
+        }
+
+        .header-title {
+            font-size: 1.38rem;
+            font-weight: 800;
+            line-height: 1.22;
+            color: #ffffff;
+        }
+
+        .header-subtitle {
+            font-size: 0.83rem;
+            color: #dbeafe;
+            margin-top: 0.14rem;
+        }
+
+        .teacher-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            margin-top: 0.42rem;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(254, 240, 138, 0.55);
+            padding: 0.24rem 0.78rem;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            color: #eff6ff;
+        }
+
+        .teacher-box strong {
+            color: #fef08a;
+            font-weight: 800;
+        }
+
+        .btn-print {
+            background: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            border: 1.5px solid rgba(255, 255, 255, 0.48);
+            padding: 0.65rem 1.15rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            transition: all 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #fef08a;
+            border-color: #fef08a;
+            color: #1e3a8a;
+        }
+
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            background: rgba(15, 23, 42, 0.42);
+            padding: 0.4rem;
+            border-radius: 14px;
+            border: 1px solid rgba(153, 246, 228, 0.25);
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: #dbeafe;
+            padding: 0.68rem 0.7rem;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: var(--indigo-900);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.24);
+        }
+
+        /* =========================================================================
+           3. KOMPONEN UMUM, ACCORDION MATERI & TABEL ANATOMI SARAF
+           ========================================================================= */
+        main {
+            flex: 1;
+            padding: 1.75rem 1rem 3rem;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.32s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--card-white);
+            border-radius: var(--radius-lg);
+            padding: 1.55rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--slate-200);
+            margin-bottom: 1.5rem;
+        }
+
+        .pill {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.24rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-indigo { background: var(--indigo-50); color: var(--indigo-800); border: 1px solid var(--indigo-border); }
+        .pill-teal { background: var(--teal-50); color: var(--teal-800); border: 1px solid var(--teal-border); }
+        .pill-amber { background: var(--amber-50); color: var(--amber-900); border: 1px solid var(--amber-border); }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--indigo-950);
+            margin-bottom: 0.45rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--slate-900);
+            margin-bottom: 0.35rem;
+        }
+
+        .tab-nav-footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+            padding-top: 1.15rem;
+            border-top: 1.5px dashed #cbd5e1;
+        }
+
+        .btn-nav-step {
+            background: var(--indigo-50);
+            color: var(--indigo-800);
+            border: 1.5px solid var(--indigo-border);
+            padding: 0.65rem 1.2rem;
+            border-radius: 11px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+
+        .btn-nav-step:hover {
+            background: var(--indigo-700);
+            color: #ffffff;
+        }
+
+        .btn-nav-step.next {
+            background: linear-gradient(90deg, var(--indigo-900), var(--teal-600));
+            color: #ffffff;
+            border: none;
+            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.24);
+        }
+
+        .accordion-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .acc-item {
+            border: 1.5px solid #cbd5e1;
+            border-radius: 15px;
+            background: var(--slate-50);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .acc-item.open {
+            border-color: var(--indigo-500);
+            background: #ffffff;
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+        }
+
+        .acc-header {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 1.05rem 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            text-align: left;
+            transition: background 0.18s;
+        }
+
+        .acc-header:hover {
+            background: var(--indigo-50);
+        }
+
+        .acc-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .acc-svg-box {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #1e3a8a, #0d9488);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 3px 8px rgba(30, 58, 138, 0.18);
+        }
+
+        .acc-tag {
+            background: var(--amber-50);
+            border: 1px solid var(--amber-border);
+            color: var(--amber-900);
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.24rem 0.72rem;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .acc-body {
+            display: none;
+            padding: 1.25rem 1.35rem 1.45rem;
+            border-top: 1px solid var(--slate-200);
+            background: #ffffff;
+            animation: fadeIn 0.25s ease;
+        }
+
+        .acc-item.open .acc-body {
+            display: block;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.15rem;
+        }
+
+        .info-panel-dark {
+            background: #0f172a;
+            color: #eff6ff;
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            border-left: 4px solid var(--teal-500);
+        }
+
+        .info-panel-dark .panel-head {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: #fef08a;
+            margin-bottom: 0.45rem;
+        }
+
+        .info-panel-indigo {
+            background: var(--indigo-50);
+            border: 1.5px solid var(--indigo-border);
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            color: var(--slate-900);
+            font-size: 0.85rem;
+        }
+
+        .info-panel-teal {
+            background: var(--teal-50);
+            border: 1.5px solid var(--teal-border);
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            color: var(--slate-900);
+            font-size: 0.85rem;
+        }
+
+        .info-panel-amber {
+            background: var(--amber-50);
+            border: 1.5px solid var(--amber-border);
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            color: var(--amber-900);
+            font-size: 0.85rem;
+        }
+
+        .info-panel-indigo ul, .info-panel-teal ul, .info-panel-amber ul {
+            padding-left: 1.15rem;
+            margin-top: 0.35rem;
+        }
+
+        .info-panel-indigo li, .info-panel-teal li, .info-panel-amber li {
+            margin-bottom: 0.34rem;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 0.65rem;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        table.sci-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.84rem;
+            background: #ffffff;
+        }
+
+        table.sci-table th {
+            background: var(--indigo-900);
+            color: #ffffff;
+            text-align: left;
+            padding: 0.72rem 0.9rem;
+            font-weight: 800;
+        }
+
+        table.sci-table td {
+            padding: 0.64rem 0.9rem;
+            border-bottom: 1px solid var(--slate-200);
+            vertical-align: top;
+        }
+
+        table.sci-table tr:nth-child(even) td {
+            background: var(--slate-50);
+        }
+
+        /* =========================================================================
+           4. TAB 2: LAB VIRTUAL SISTEM SARAF (2 SIMULATOR INTERAKTIF)
+           ========================================================================= */
+        .lab-panel {
+            background: linear-gradient(135deg, #eff6ff 0%, #ffffff 55%, #f0fdfa 100%);
+            border: 2px solid var(--indigo-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .scenario-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-top: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .scen-btn {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: var(--slate-900);
+            padding: 0.78rem 0.95rem;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.16s;
+            display: flex;
+            flex-direction: column;
+            gap: 0.18rem;
+        }
+
+        .scen-btn:hover {
+            border-color: var(--indigo-500);
+            background: var(--indigo-50);
+        }
+
+        .scen-btn.active {
+            background: linear-gradient(125deg, #1e3a8a, #1d4ed8);
+            border-color: #1e3a8a;
+            color: #ffffff;
+            box-shadow: 0 5px 14px rgba(30, 58, 138, 0.22);
+        }
+
+        .scen-btn small {
+            font-size: 0.74rem;
+            font-weight: 600;
+            opacity: 0.86;
+        }
+
+        .trigger-bar {
+            background: #ffffff;
+            border: 1.5px solid var(--teal-border);
+            border-radius: 12px;
+            padding: 0.85rem 1.05rem;
+            margin-bottom: 1.15rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .btn-trigger {
+            background: linear-gradient(90deg, #d97706, #f59e0b);
+            color: #ffffff;
+            border: none;
+            padding: 0.7rem 1.3rem;
+            border-radius: 10px;
+            font-size: 0.86rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);
+            transition: transform 0.15s, filter 0.15s;
+        }
+
+        .btn-trigger:hover:not(:disabled) {
+            filter: brightness(1.06);
+            transform: translateY(-1px);
+        }
+
+        .btn-trigger:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .ms-badge {
+            background: var(--indigo-950);
+            color: #fef08a;
+            padding: 0.36rem 0.9rem;
+            border-radius: 8px;
+            font-size: 0.86rem;
+            font-weight: 800;
+        }
+
+        .sim-grid {
+            display: grid;
+            grid-template-columns: 1.38fr 1fr;
+            gap: 1.35rem;
+            align-items: stretch;
+        }
+
+        .sim-stage-dark {
+            background: #0f172a;
+            color: #eff6ff;
+            border-radius: 16px;
+            padding: 1.15rem;
+            border: 1.5px solid #1e40af;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.8rem;
+        }
+
+        .control-box {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 15px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        .metric-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.55rem;
+        }
+
+        .metric-card {
+            background: var(--indigo-50);
+            border: 1px solid var(--indigo-border);
+            border-radius: 10px;
+            padding: 0.55rem 0.72rem;
+        }
+
+        .metric-card span {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--indigo-800);
+        }
+
+        .metric-card strong {
+            font-size: 0.83rem;
+            color: var(--slate-900);
+        }
+
+        /* Simulator 2: Mode Switcher Peta Otak Interaktif vs Kuis 8 Kasus */
+        .mode-switch-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .mode-btn {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: var(--slate-900);
+            padding: 0.62rem 1.1rem;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.16s;
+        }
+
+        .mode-btn.active {
+            background: var(--teal-700);
+            border-color: var(--teal-700);
+            color: #ffffff;
+            box-shadow: 0 3px 10px rgba(13, 148, 136, 0.24);
+        }
+
+        .brain-chip-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.45rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .brain-part-btn {
+            background: var(--slate-50);
+            border: 1.5px solid #cbd5e1;
+            color: var(--slate-900);
+            padding: 0.52rem 0.7rem;
+            border-radius: 9px;
+            font-size: 0.79rem;
+            font-weight: 700;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .brain-part-btn:hover {
+            border-color: var(--teal-600);
+            background: var(--teal-50);
+        }
+
+        .brain-part-btn.active {
+            background: var(--indigo-900);
+            border-color: var(--indigo-900);
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        .challenge-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            background: #ffffff;
+            border: 1.5px solid var(--amber-border);
+            border-radius: 12px;
+            padding: 0.85rem 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .case-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.95rem;
+        }
+
+        .case-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 1rem 1.1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.65rem;
+        }
+
+        .case-card.solved-ok {
+            border-color: var(--teal-600);
+            background: var(--teal-50);
+        }
+
+        .case-card.solved-bad {
+            border-color: var(--danger-red);
+            background: var(--danger-light);
+        }
+
+        .neuro-btn-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.42rem;
+        }
+
+        .cls-chip-btn {
+            background: var(--slate-50);
+            border: 1.5px solid #cbd5e1;
+            color: var(--slate-900);
+            padding: 0.46rem 0.55rem;
+            border-radius: 8px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s;
+            text-align: center;
+        }
+
+        .cls-chip-btn:hover:not(:disabled) {
+            background: var(--indigo-50);
+            border-color: var(--indigo-500);
+            color: var(--indigo-800);
+        }
+
+        .cls-chip-btn.picked-ok {
+            background: var(--teal-700);
+            border-color: var(--teal-700);
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        .cls-chip-btn.picked-bad {
+            background: var(--danger-red);
+            border-color: var(--danger-red);
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        /* =========================================================================
+           5. TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL)
+           ========================================================================= */
+        .ex-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .ex-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ex-num {
+            background: var(--indigo-900);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 8px;
+        }
+
+        .ex-topic {
+            background: var(--amber-50);
+            color: var(--amber-900);
+            border: 1px solid var(--amber-border);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .ex-q-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--slate-900);
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+
+        .btn-sol {
+            background: var(--indigo-800);
+            color: #ffffff;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-sol:hover {
+            background: var(--teal-700);
+        }
+
+        .ex-sol-box {
+            display: none;
+            margin-top: 1rem;
+            background: var(--indigo-50);
+            border-left: 4px solid var(--indigo-700);
+            border-radius: 0 12px 12px 0;
+            padding: 1rem 1.25rem;
+            font-size: 0.88rem;
+        }
+
+        .ex-sol-box.open {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .sol-step {
+            padding-bottom: 0.55rem;
+            margin-bottom: 0.55rem;
+            border-bottom: 1px solid var(--indigo-border);
+        }
+
+        .sol-step:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .sol-lbl {
+            font-weight: 800;
+            color: var(--indigo-900);
+            display: inline-block;
+            min-width: 195px;
+        }
+
+        .final-ans-pill {
+            display: inline-block;
+            background: #ffffff;
+            border: 1.5px solid var(--teal-700);
+            color: var(--indigo-900);
+            padding: 0.3rem 0.75rem;
+            border-radius: 8px;
+            font-weight: 800;
+        }
+
+        /* =========================================================================
+           6. TAB 4: LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR PILIHAN GANDA A-D)
+           ========================================================================= */
+        .student-bar {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 0.8fr auto;
+            gap: 0.85rem;
+            align-items: end;
+            background: var(--indigo-50);
+            border: 1px solid var(--indigo-border);
+            padding: 1rem;
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--indigo-900);
+            margin-bottom: 0.3rem;
+        }
+
+        .field-group input, .field-group select {
+            width: 100%;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9px;
+            border: 1px solid #93c5fd;
+            font-size: 0.9rem;
+            background: #ffffff;
+            color: var(--slate-900);
+        }
+
+        .progress-badge {
+            background: #ffffff;
+            border: 1.5px solid var(--indigo-800);
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--indigo-900);
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .q-jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+            padding: 0.75rem;
+            background: var(--slate-100);
+            border-radius: 12px;
+            border: 1px solid var(--slate-200);
+            align-items: center;
+        }
+
+        .q-dots-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            align-items: center;
+        }
+
+        .q-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: var(--slate-700);
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .q-dot.answered {
+            background: var(--indigo-50);
+            border-color: var(--indigo-500);
+            color: var(--indigo-900);
+        }
+
+        .q-dot.ok {
+            background: var(--teal-700);
+            border-color: var(--teal-700);
+            color: #ffffff;
+        }
+
+        .q-dot.bad {
+            background: var(--danger-red);
+            border-color: var(--danger-red);
+            color: #ffffff;
+        }
+
+        .btn-shuffle {
+            background: var(--amber-50);
+            border: 1.5px solid var(--amber-border);
+            color: var(--amber-900);
+            padding: 0.45rem 0.85rem;
+            border-radius: 9px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .btn-shuffle:hover {
+            background: var(--amber-600);
+            color: #ffffff;
+        }
+
+        .quiz-card {
+            background: #ffffff;
+            border: 1.5px solid var(--slate-200);
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.15rem;
+            scroll-margin-top: 155px;
+        }
+
+        .quiz-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-num-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+            color: var(--indigo-900);
+        }
+
+        .quiz-num-label span {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: var(--indigo-50);
+            border: 1px solid var(--indigo-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quiz-q {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--slate-900);
+            margin-bottom: 0.85rem;
+            white-space: pre-line;
+        }
+
+        .quiz-svg-box {
+            background: var(--slate-50);
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.75rem;
+            margin-bottom: 0.9rem;
+            text-align: center;
+        }
+
+        .opts-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            background: var(--slate-50);
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.88rem;
+            color: var(--slate-700);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover:not(:disabled) {
+            background: var(--indigo-50);
+            border-color: var(--indigo-500);
+        }
+
+        .opt-btn.selected {
+            background: var(--indigo-50);
+            border-color: var(--indigo-500);
+            color: var(--indigo-950);
+            font-weight: 700;
+        }
+
+        .opt-btn.correct {
+            background: var(--teal-50);
+            border-color: var(--teal-700);
+            color: var(--teal-800);
+            font-weight: 700;
+        }
+
+        .opt-btn.wrong {
+            background: var(--danger-light);
+            border-color: var(--danger-red);
+            color: #991b1b;
+            font-weight: 700;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .opt-letter {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: #ffffff;
+            border: 1px solid #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .opt-btn.selected .opt-letter {
+            background: var(--indigo-600);
+            color: #ffffff;
+            border-color: var(--indigo-600);
+        }
+
+        .opt-btn.correct .opt-letter {
+            background: var(--teal-700);
+            color: #ffffff;
+            border-color: var(--teal-700);
+        }
+
+        .opt-btn.wrong .opt-letter {
+            background: var(--danger-red);
+            color: #ffffff;
+            border-color: var(--danger-red);
+        }
+
+        .quiz-exp {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            background: var(--amber-50);
+            border: 1px solid var(--amber-border);
+            color: var(--amber-900);
+        }
+
+        .quiz-exp.is-ok {
+            background: var(--teal-50);
+            border-color: var(--teal-border);
+            color: var(--teal-800);
+        }
+
+        .result-banner {
+            display: none;
+            background: linear-gradient(125deg, #1e3a8a 0%, #2563eb 52%, #0d9488 100%);
+            color: #ffffff;
+            border-radius: 18px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .result-banner.show {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.25rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .score-card {
+            background: #ffffff;
+            color: var(--indigo-900);
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .score-card .big-score {
+            font-size: 2.75rem;
+            font-weight: 900;
+            line-height: 1.1;
+            display: block;
+            font-family: var(--font-mono);
+        }
+
+        .quiz-footer-btns {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-submit-eval {
+            background: linear-gradient(90deg, var(--indigo-900), var(--teal-600));
+            color: #ffffff;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(13, 148, 136, 0.28);
+        }
+
+        .btn-submit-eval:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-reset-eval {
+            background: var(--slate-200);
+            color: var(--slate-900);
+            border: none;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .warn-banner {
+            display: none;
+            background: var(--amber-100);
+            border: 1px solid var(--amber-500);
+            color: var(--amber-900);
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 0.75rem;
+        }
+
+        /* =========================================================================
+           7. FOOTER, RESPONSIF & PRINT STYLESHEET (CETAK / SIMPAN PDF / LKPD)
+           ========================================================================= */
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--slate-200);
+            padding: 1.25rem 1rem;
+            text-align: center;
+            font-size: 0.83rem;
+            color: var(--slate-500);
+        }
+
+        @media (max-width: 960px) {
+            .grid-2, .sim-grid, .scenario-grid, .case-grid, .brain-chip-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-tabs {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .student-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            header, .nav-tabs, .btn-print, .quiz-footer-btns, .lab-panel, .q-jump-bar, .tab-nav-footer, footer {
+                display: none !important;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            .acc-body, .ex-sol-box {
+                display: block !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+            .card, .quiz-card, .ex-card, .acc-item {
+                box-shadow: none !important;
+                border: 1px solid #94a3b8 !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================================
+         HEADER PROFESIONAL NEUROBIOLOGI & IDENTITAS GURU PENYUSUN
+         ========================================================================= -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="brand-wrap">
+                    <div class="brand-icon" aria-hidden="true">
+                        <!-- Ikon SVG Neuron & Impuls Listrik Saraf -->
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#99f6e4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="8" cy="12" r="4" fill="rgba(20,184,166,0.28)"></circle>
+                            <path d="M5 9L2 6M5 15l-3 3M8 8V4M8 16v4"></path>
+                            <path d="M12 12h7" stroke="#fef08a" stroke-width="2.4"></path>
+                            <path d="M19 12l3-3M19 12l3 3M19 12h3" stroke="#fef08a"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="header-badge">Ilmu Pengetahuan Alam (IPA) &bull; SMP Kelas IX &bull; Fase D (Kurikulum Merdeka)</span>
+                        <h1 class="header-title">Bahan Ajar IPA Interaktif: Sistem Saraf pada Manusia</h1>
+                        <p class="header-subtitle">Struktur Neuron, Mekanisme Impuls &amp; Sinapsis, Sistem Saraf Pusat-Tepi, Lab Virtual &amp; Evaluasi Mandiri</p>
+                        <div class="teacher-box">
+                            <span>Disusun oleh: <strong>Ibu Iin Indriyati (Guru IPA SMP)</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-print" onclick="window.print()" title="Cetak seluruh bahan ajar atau simpan sebagai PDF / LKPD">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                        <rect x="6" y="14" width="12" height="8"></rect>
+                    </svg>
+                    Cetak / Simpan PDF
+                </button>
+            </div>
+
+            <!-- Navigasi 4 Tab Interaktif -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+                    🧠 1. Materi &amp; Konsep Inti
+                </button>
+                <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+                    ⚡ 2. Lab Virtual Sistem Saraf
+                </button>
+                <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+                    💡 3. Contoh Soal &amp; Pembahasan (5 Soal)
+                </button>
+                <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+                    ✍️ 4. Latihan Soal Evaluasi (10 Butir)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         KONTEN UTAMA
+         ========================================================================= -->
+    <main class="container">
+
+        <!-- =====================================================================
+             TAB 1: MATERI & KONSEP INTI (5 KARTU ACCORDION INTERAKTIF)
+             ===================================================================== -->
+        <section id="panel-1" class="tab-panel active">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;">
+                    <div>
+                        <span class="pill pill-indigo">Peta Konsep Neurobiologi Manusia • Klik Kartu untuk Membuka / Menutup</span>
+                        <h2>Lima Konsep Inti Sistem Saraf pada Manusia</h2>
+                        <p style="font-size: 0.9rem; color: var(--slate-500);">
+                            Klik setiap kartu accordion berikut untuk mempelajari struktur &amp; jenis neuron, mekanisme penghantaran impuls &amp; sinapsis, Sistem Saraf Pusat (Otak, Meninges, Medula Spinalis), Sistem Saraf Tepi (Somatik &amp; Otonom) beserta Gerak Sadar vs Refleks, hingga kelainan &amp; kesehatan sistem saraf:
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all-acc" onclick="toggleAllAcc()">Buka Semua Kartu Materi</button>
+                </div>
+
+                <div class="accordion-list" id="accordion-container"></div>
+
+                <div class="tab-nav-footer">
+                    <span style="font-size: 0.82rem; color: var(--slate-500);">Sudah memahami kelima konsep sistem saraf? Lanjutkan untuk menguji jalur impuls gerak refleks vs gerak sadar dan peta otak di Lab Virtual!</span>
+                    <button class="btn-nav-step next" onclick="switchTab(2)">Lanjut ke Tahap Berikutnya: Lab Virtual Sistem Saraf &rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 2: LAB VIRTUAL SISTEM SARAF (2 SIMULATOR INTERAKTIF)
+             ===================================================================== -->
+        <section id="panel-2" class="tab-panel">
+
+            <!-- SIMULATOR 1: EKSPLORASI JALUR IMPULS & ANIMASI GERAK SADAR VS GERAK REFLEKS -->
+            <div class="lab-panel">
+                <span class="pill pill-indigo">Simulator 1 • Animasi Lengkung Refleks Spinal, Refleks Kranial &amp; Jalur Gerak Sadar</span>
+                <h2>Eksplorasi Jalur Impuls &amp; Animasi Gerak Sadar vs Gerak Refleks</h2>
+                <p style="font-size: 0.88rem; color: var(--slate-500);">
+                    Pilih salah satu dari <strong>4 skenario stimulus nyata</strong> berikut, lalu klik tombol <strong>"Kirim Rangsangan (Picu Impuls!)"</strong> untuk mengamati aliran impuls listrik saraf menyala secara berurutan (<em>Reseptor &rarr; Neuron Sensorik &rarr; Pusat Integrasi &rarr; Neuron Motorik &rarr; Efektor</em>) beserta waktu tempuhnya dalam milidetik (<code class="mono">ms</code>)!
+                </p>
+
+                <!-- 4 Skenario Stimulus -->
+                <div class="scenario-grid">
+                    <button class="scen-btn active" id="scen-btn-0" onclick="selectScenario(0)">
+                        <span>🔥 1. Tangan Menyentuh Panci Panas</span>
+                        <small>Gerak Refleks Spinal &bull; Pusat Integrasi: Sumsum Tulang Belakang (Medula Spinalis)</small>
+                    </button>
+                    <button class="scen-btn" id="scen-btn-1" onclick="selectScenario(1)">
+                        <span>🔨 2. Lutut Diketuk Palu Refleks (Refleks Patela)</span>
+                        <small>Refleks Regang Monosinaptik &bull; Pusat Integrasi: Medula Spinalis Segmen Lumbal</small>
+                    </button>
+                    <button class="scen-btn" id="scen-btn-2" onclick="selectScenario(2)">
+                        <span>🔦 3. Mata Terkena Kilatan Cahaya Senter</span>
+                        <small>Gerak Refleks Kranial (Refleks Pupil) &bull; Pusat Integrasi: Batang Otak / Otak Tengah</small>
+                    </button>
+                    <button class="scen-btn" id="scen-btn-3" onclick="selectScenario(3)">
+                        <span>⚽ 4. Melihat Bola Datang Lalu Menangkapnya dengan Sengaja</span>
+                        <small>Gerak Sadar Terkoordinasi &bull; Pusat Integrasi: Korteks Serebrum (Otak Besar)</small>
+                    </button>
+                </div>
+
+                <!-- Bar Tombol Picu Impuls & Penghitung Milidetik -->
+                <div class="trigger-bar">
+                    <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+                        <button class="btn-trigger" id="btn-trigger-impulse" onclick="triggerImpulseAnimation()">
+                            ⚡ Kirim Rangsangan (Picu Impuls!)
+                        </button>
+                        <span style="font-size: 0.83rem; font-weight: 700; color: var(--indigo-900);" id="anim-step-text">
+                            Siap menguji jalur impuls! Klik tombol di samping untuk memicu rangsangan.
+                        </span>
+                    </div>
+                    <span class="ms-badge mono" id="impulse-time-badge">Waktu Tempuh: 0 ms</span>
+                </div>
+
+                <div class="sim-grid">
+                    <!-- Panggung SVG Anatomi Jalur Saraf -->
+                    <div class="sim-stage-dark">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.4rem;">
+                            <span style="font-size: 0.9rem; font-weight: 800; color: #fef08a;" id="sim-scen-title">Skenario 1: Tangan Menyentuh Panci Panas (Refleks Spinal)</span>
+                            <span class="mono" style="font-size: 0.78rem; background: rgba(255,255,255,0.14); padding: 0.22rem 0.68rem; border-radius: 6px; color: #99f6e4;" id="sim-type-badge">Jenis: Gerak Refleks Spinal</span>
+                        </div>
+
+                        <svg id="reflex-sim-svg" viewBox="0 0 560 275" width="100%" height="270"></svg>
+
+                        <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(153,246,228,0.22); border-radius: 10px; padding: 0.68rem 0.88rem; font-size: 0.81rem; color: #eff6ff;" id="sim-live-log">
+                        </div>
+                    </div>
+
+                    <!-- Panel Indikator Bagian Tubuh & Penjelasan Fisiologis -->
+                    <div class="control-box">
+                        <div class="metric-grid-2">
+                            <div class="metric-card">
+                                <span>Reseptor Penerima</span>
+                                <strong id="m-receptor">Termoreseptor &amp; nosiseptor kulit</strong>
+                            </div>
+                            <div class="metric-card">
+                                <span>Pusat Integrasi Saraf</span>
+                                <strong id="m-center">Sumsum Tulang Belakang (Medula Spinalis)</strong>
+                            </div>
+                            <div class="metric-card">
+                                <span>Efektor Pelaksana</span>
+                                <strong id="m-effector">Otot bisep lengan (menarik tangan)</strong>
+                            </div>
+                            <div class="metric-card">
+                                <span>Total Waktu Respons</span>
+                                <strong class="mono" id="m-latency">~35 ms (Sangat Cepat)</strong>
+                            </div>
+                        </div>
+
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.25rem;">⚡ Urutan Lintasan Impuls Saraf:</strong>
+                            <p id="m-pathway-chain" style="font-size: 0.82rem; font-weight: 700;"></p>
+                        </div>
+
+                        <div class="info-panel-teal">
+                            <strong style="color: var(--teal-800); display: block; margin-bottom: 0.25rem;">🔬 Analisis Fisiologis &amp; Makna Biologis:</strong>
+                            <p id="m-physio-detail" style="font-size: 0.82rem;"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULATOR 2: PETA INTERAKTIF FUNGSI BAGIAN OTAK & UJI SIMPATIK-PARASIMPATIK -->
+            <div class="lab-panel" style="background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 55%, #fffbeb 100%); border-color: var(--teal-border);">
+                <span class="pill pill-teal">Simulator 2 • Eksplorasi Anatomi Otak &amp; Tantangan 8 Studi Kasus Klinis</span>
+                <h2>Peta Interaktif Fungsi Bagian Otak &amp; Uji Simpatik-Parasimpatik</h2>
+                <p style="font-size: 0.88rem; color: var(--slate-500);">
+                    Gunakan <strong>Mode A (Peta Otak Interaktif)</strong> untuk menjelajahi 7 struktur utama otak manusia dan dampak klinis cederanya, lalu uji pemahamanmu di <strong>Mode B (Tantangan Kuis Cepat 8 Studi Kasus)</strong>!
+                </p>
+
+                <div class="mode-switch-bar">
+                    <button class="mode-btn active" id="sim2-mode-a" onclick="switchSim2Mode('A')">
+                        🧠 Mode A: Peta Otak Interaktif (7 Struktur Utama)
+                    </button>
+                    <button class="mode-btn" id="sim2-mode-b" onclick="switchSim2Mode('B')">
+                        🩺 Mode B: Tantangan Kuis Cepat 8 Studi Kasus Klinis &amp; Otonom
+                    </button>
+                </div>
+
+                <!-- MODE A: PETA OTAK INTERAKTIF -->
+                <div id="sim2-panel-a">
+                    <div class="sim-grid">
+                        <div class="sim-stage-dark">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-size: 0.9rem; font-weight: 800; color: #fef08a;">Penampang Sagital Otak Manusia (Klik Area atau Tombol)</span>
+                                <span class="mono" style="font-size: 0.76rem; color: #99f6e4;">SSP • Ensefalon</span>
+                            </div>
+
+                            <svg id="brain-map-svg" viewBox="0 0 540 285" width="100%" height="275"></svg>
+
+                            <p style="font-size: 0.79rem; color: #cbd5e1; text-align: center;">
+                                Klik langsung bagian otak berwarna pada diagram di atas atau pilih tombol di sebelah kanan.
+                            </p>
+                        </div>
+
+                        <div class="control-box">
+                            <div>
+                                <label style="display: block; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: var(--indigo-800); margin-bottom: 0.45rem;">Pilih Struktur Otak untuk Dianalisis:</label>
+                                <div class="brain-chip-grid" id="brain-btn-list"></div>
+                            </div>
+
+                            <div class="info-panel-indigo">
+                                <strong style="color: var(--indigo-900); font-size: 0.94rem; display: block; margin-bottom: 0.25rem;" id="brain-part-title">1. Lobus Frontal (Otak Besar Depan)</strong>
+                                <p style="font-size: 0.83rem;" id="brain-part-func"></p>
+                            </div>
+
+                            <div class="info-panel-amber">
+                                <strong style="color: var(--amber-900); display: block; margin-bottom: 0.25rem;">⚠️ Dampak Klinis Jika Mengalami Cedera / Kerusakan:</strong>
+                                <p style="font-size: 0.83rem;" id="brain-part-damage"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODE B: TANTANGAN KUIS CEPAT 8 STUDI KASUS -->
+                <div id="sim2-panel-b" style="display: none;">
+                    <div class="challenge-header">
+                        <div style="font-size: 0.88rem; font-weight: 800; color: var(--indigo-900);">
+                            Skor Diagnosis Sistem Saraf: <span class="mono" style="font-size: 1.05rem; color: var(--amber-900);" id="neuro-score-lbl">0 / 8 benar</span>
+                            <span style="font-weight: 600; color: var(--slate-500); margin-left: 0.5rem;" id="neuro-done-lbl">(Terjawab: 0 dari 8)</span>
+                        </div>
+                        <button class="btn-reset-eval" style="padding: 0.45rem 0.9rem; font-size: 0.8rem;" onclick="resetNeuroChallenge()">🔄 Reset Semua Studi Kasus</button>
+                    </div>
+
+                    <div class="case-grid" id="neuro-challenge-grid"></div>
+                </div>
+            </div>
+
+            <div class="tab-nav-footer">
+                <button class="btn-nav-step" onclick="switchTab(1)">&larr; Sebelumnya: Materi &amp; Konsep Inti</button>
+                <button class="btn-nav-step next" onclick="switchTab(3)">Lanjut ke Tahap Berikutnya: Contoh Soal &amp; Pembahasan &rarr;</button>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL URAIAN / HOTS)
+             ===================================================================== -->
+        <section id="panel-3" class="tab-panel">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+                    <div>
+                        <span class="pill pill-indigo">Panduan Analisis HOTS &amp; Studi Kasus Klinis • Uraian Sistematis Kelas IX</span>
+                        <h2>Contoh Soal &amp; Pembahasan Bertahap (5 Soal)</h2>
+                        <p style="font-size: 0.88rem; color: var(--slate-500);">
+                            Klik tombol <strong>"Tampilkan Pembahasan"</strong> pada setiap soal untuk mempelajari alur penyelesaian sistematis mulai dari <em>Diketahui / Identifikasi Masalah, Konsep Kunci, Langkah Analisis, hingga Kesimpulan Jawaban</em>.
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all-ex" onclick="toggleAllExamples()">Tampilkan Semua Pembahasan</button>
+                </div>
+
+                <div id="examples-container"></div>
+
+                <div class="tab-nav-footer">
+                    <button class="btn-nav-step" onclick="switchTab(2)">&larr; Sebelumnya: Lab Virtual Sistem Saraf</button>
+                    <button class="btn-nav-step next" onclick="switchTab(4)">Lanjut ke Tahap Berikutnya: Latihan Soal Evaluasi (10 Butir) &rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 4: LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR PILIHAN GANDA A-D)
+             ===================================================================== -->
+        <section id="panel-4" class="tab-panel">
+            <div class="card">
+                <span class="pill pill-amber">Evaluasi Mandiri Siswa • Skala 0–100</span>
+                <h2>Latihan Soal Evaluasi — Sistem Saraf pada Manusia (10 Butir)</h2>
+                <p style="font-size: 0.88rem; color: var(--slate-500); margin-bottom: 1rem;">
+                    Isi identitasmu (<strong>Nama Lengkap Siswa</strong>, <strong>Kelas IX-A s.d. IX-H</strong>, dan <strong>Nomor Absen</strong>), kerjakan seluruh 10 butir soal pilihan ganda A&ndash;D berikut, lalu tekan <strong>"Selesai &amp; Cek Nilai"</strong>!
+                </p>
+
+                <!-- Formulir Identitas Siswa -->
+                <div class="student-bar">
+                    <div class="field-group">
+                        <label for="siswa-nama">Nama Lengkap Siswa:</label>
+                        <input type="text" id="siswa-nama" placeholder="Ketik nama lengkapmu...">
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-kelas">Kelas:</label>
+                        <select id="siswa-kelas">
+                            <option value="">-- Pilih Kelas --</option>
+                            <option value="IX-A">IX-A</option>
+                            <option value="IX-B">IX-B</option>
+                            <option value="IX-C">IX-C</option>
+                            <option value="IX-D">IX-D</option>
+                            <option value="IX-E">IX-E</option>
+                            <option value="IX-F">IX-F</option>
+                            <option value="IX-G">IX-G</option>
+                            <option value="IX-H">IX-H</option>
+                        </select>
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-absen">Nomor Absen:</label>
+                        <input type="text" id="siswa-absen" placeholder="Contoh: 14">
+                    </div>
+                    <div class="progress-badge">
+                        Terjawab: <span id="quiz-progress-lbl" class="mono">0 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Navigasi Nomor & Tombol Acak Urutan Soal -->
+                <div class="q-jump-bar" id="q-jump-bar"></div>
+
+                <!-- Banner Hasil Evaluasi Otomatis -->
+                <div class="result-banner" id="result-banner">
+                    <div>
+                        <span style="display: inline-block; background: rgba(15,23,42,0.45); border: 1px solid rgba(153,246,228,0.35); padding: 0.14rem 0.68rem; border-radius: 999px; font-size: 0.72rem; font-weight: 800; color: #99f6e4;">Rekap Evaluasi IPA Kelas IX • Disusun oleh: Ibu Iin Indriyati</span>
+                        <h2 style="color: #ffffff; margin-top: 0.35rem;" id="result-predikat">Predikat: Sangat Baik</h2>
+                        <p style="font-size: 0.9rem; color: #dbeafe;" id="result-student">Siswa: -</p>
+                        <p style="font-size: 0.86rem; color: #fef08a; margin-top: 0.3rem;" id="result-stats">
+                            Jawaban Benar: 0 | Jawaban Salah: 0
+                        </p>
+                    </div>
+                    <div class="score-card">
+                        <span style="font-size: 0.72rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Nilai Akhir</span>
+                        <span class="big-score" id="result-score">100</span>
+                        <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Skala 0 &ndash; 100</span>
+                    </div>
+                </div>
+
+                <!-- Daftar 10 Butir Soal -->
+                <div id="quiz-list-container"></div>
+
+                <div class="warn-banner" id="quiz-warn"></div>
+
+                <!-- Tombol Evaluasi -->
+                <div class="quiz-footer-btns">
+                    <button class="btn-reset-eval" onclick="resetQuiz(false)">🔄 Ulangi Latihan</button>
+                    <button class="btn-submit-eval" id="btn-submit-eval" onclick="gradeQuiz()">🎯 Selesai &amp; Cek Nilai</button>
+                </div>
+
+                <div class="tab-nav-footer">
+                    <button class="btn-nav-step" onclick="switchTab(3)">&larr; Sebelumnya: Contoh Soal &amp; Pembahasan</button>
+                    <button class="btn-nav-step" onclick="switchTab(1)">🏠 Kembali ke Tab 1: Materi &amp; Konsep Inti</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================================
+         FOOTER RESMI
+         ========================================================================= -->
+    <footer>
+        <div class="container">
+            <p><strong>Bahan Ajar IPA Interaktif: Sistem Saraf pada Manusia (SMP Kelas IX • Fase D • Kurikulum Merdeka)</strong> • Disusun oleh: <strong>Ibu Iin Indriyati (Guru IPA SMP)</strong></p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         JAVASCRIPT LOGIKA INTERAKTIF, LAB VIRTUAL NEUROBIOLOGI SVG & EVALUASI
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // 1. NAVIGASI 4 TAB UTAMA
+        // =========================================================================
+        function switchTab(idx) {
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`panel-${i}`).classList.remove('active');
+                document.getElementById(`tab-btn-${i}`).classList.remove('active');
+            }
+            document.getElementById(`panel-${idx}`).classList.add('active');
+            document.getElementById(`tab-btn-${idx}`).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 2. TAB 1 - 5 KARTU ACCORDION INTERAKTIF DENGAN ILUSTRASI SVG SARAF
+        // =========================================================================
+        const accordionTopics = [
+            {
+                svgIcon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="3.5"/><path d="M4.5 9.5L2 7M4.5 14.5L2 17M7 8.5V5M7 15.5V19"/><path d="M10.5 12h8"/><path d="M18.5 12l3-2.5M18.5 12l3 2.5"/></svg>`,
+                title: "1. Sel Saraf (Neuron) — Struktur, Fungsi Bagian & 3 Jenis Neuron",
+                subtitle: "Dendrit, Badan Sel/Perikarion, Akson, Selubung Mielin, Sel Schwann, Nodus Ranvier, Sinapsis & 3 Tipe Neuron",
+                tag: "Struktur & Jenis Neuron",
+                html: `
+                    <div class="grid-2" style="margin-bottom: 0.95rem;">
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.3rem;">Bagian-Bagian Utama Sel Saraf (Neuron) &amp; Fungsinya:</strong>
+                            <ul>
+                                <li><strong>Dendrit:</strong> Serabut saraf pendek bercabang yang berfungsi <strong>menerima impuls (rangsangan)</strong> dari reseptor atau neuron lain dan menghantarkannya <strong>menuju badan sel</strong>.</li>
+                                <li><strong>Badan Sel (Perikarion):</strong> Mengandung inti sel (nukleus) dan sitoplasma (neuroplasma); berfungsi mengatur metabolisme sel saraf serta meneruskan impuls dari dendrit ke akson.</li>
+                                <li><strong>Akson (Neurit):</strong> Serabut panjang tunggal yang berfungsi <strong>menghantarkan impuls menjauhi badan sel</strong> menuju neuron lain atau ke organ efektor (otot/kelenjar).</li>
+                                <li><strong>Selubung Mielin &amp; Sel Schwann:</strong> Selubung mielin adalah lapisan lemak fosfolipid pembungkus akson yang dibentuk oleh <strong>Sel Schwann</strong>; berfungsi melindungi akson dan <strong>mempercepat penghantaran impuls</strong>.</li>
+                                <li><strong>Nodus Ranvier:</strong> Celah lekukan pada akson yang tidak terbungkus mielin; berfungsi tempat terjadinya loncatan impuls (<em>konduksi saltatori</em>) sehingga jalannya impuls jauh lebih cepat.</li>
+                                <li><strong>Terminal Akson (Sinapsis):</strong> Ujung percabangan akson yang melepaskan zat kimia <em>neurotransmitter</em> untuk meneruskan impuls ke sel berikutnya.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-teal">
+                            <strong style="color: var(--teal-800); display: block; margin-bottom: 0.3rem;">3 Jenis Sel Saraf (Neuron) Berdasarkan Fungsinya:</strong>
+                            <ul>
+                                <li><strong>1. Neuron Sensorik (Aferen):</strong> Menghantarkan impuls dari <strong>alat indra (reseptor) menuju ke Sistem Saraf Pusat</strong> (otak atau sumsum tulang belakang). Memiliki dendrit yang panjang dan akson yang pendek.</li>
+                                <li><strong>2. Interneuron (Neuron Konektor / Asosiasi):</strong> Terletak di dalam otak dan sumsum tulang belakang; berfungsi <strong>menghubungkan neuron sensorik dengan neuron motorik</strong> serta mengolah informasi rangsangan.</li>
+                                <li><strong>3. Neuron Motorik (Eferen):</strong> Menghantarkan impuls perintah dari <strong>Sistem Saraf Pusat menuju ke organ efektor</strong> (otot atau kelenjar) untuk menghasilkan tanggapan/gerakan. Memiliki dendrit pendek dan akson sangat panjang.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Diagram SVG Neuron Bermielin Berlabel -->
+                    <div class="info-panel-dark">
+                        <div class="panel-head">Diagram Anatomi Struktur Sel Saraf (Neuron Bermielin) &amp; Arah Aliran Impuls</div>
+                        <svg viewBox="0 0 660 190" width="100%" height="185">
+                            <!-- Arah Impuls Panah Atas -->
+                            <line x1="65" y1="22" x2="585" y2="22" stroke="#fef08a" stroke-width="2" stroke-dasharray="5 3"/>
+                            <polygon points="585,17 598,22 585,27" fill="#fef08a"/>
+                            <text x="330" y="15" text-anchor="middle" fill="#fef08a" font-size="10" font-weight="bold">Arah Aliran Impuls Saraf (Dendrit &rarr; Badan Sel &rarr; Akson &rarr; Terminal Akson)</text>
+
+                            <!-- Cabang Dendrit -->
+                            <path d="M 95 95 L 55 62 M 55 62 L 35 52 M 55 62 L 45 78" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M 90 110 L 42 110 M 42 110 L 25 98 M 42 110 L 25 122" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M 98 126 L 56 156 M 56 156 L 38 148 M 56 156 L 46 170" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+
+                            <!-- Badan Sel & Nukleus -->
+                            <circle cx="122" cy="110" r="30" fill="#2563eb" stroke="#93c5fd" stroke-width="2.5"/>
+                            <circle cx="122" cy="110" r="11" fill="#fef08a" stroke="#1e3a8a" stroke-width="1.5"/>
+
+                            <!-- Akson Inti -->
+                            <line x1="152" y1="110" x2="535" y2="110" stroke="#f59e0b" stroke-width="5"/>
+
+                            <!-- 4 Segmen Selubung Mielin + Sel Schwann -->
+                            <rect x="172" y="96" width="66" height="28" rx="12" fill="#14b8a6" stroke="#99f6e4" stroke-width="1.8"/>
+                            <circle cx="205" cy="102" r="3.5" fill="#0f172a"/>
+
+                            <rect x="256" y="96" width="66" height="28" rx="12" fill="#14b8a6" stroke="#99f6e4" stroke-width="1.8"/>
+                            <circle cx="289" cy="102" r="3.5" fill="#0f172a"/>
+
+                            <rect x="340" y="96" width="66" height="28" rx="12" fill="#14b8a6" stroke="#99f6e4" stroke-width="1.8"/>
+                            <circle cx="373" cy="102" r="3.5" fill="#0f172a"/>
+
+                            <rect x="424" y="96" width="66" height="28" rx="12" fill="#14b8a6" stroke="#99f6e4" stroke-width="1.8"/>
+                            <circle cx="457" cy="102" r="3.5" fill="#0f172a"/>
+
+                            <!-- Terminal Akson / Sinapsis -->
+                            <path d="M 535 110 L 580 76 M 535 110 L 588 110 M 535 110 L 580 144" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="583" cy="74" r="5" fill="#fef08a"/>
+                            <circle cx="591" cy="110" r="5" fill="#fef08a"/>
+                            <circle cx="583" cy="146" r="5" fill="#fef08a"/>
+
+                            <!-- Label Anatomi -->
+                            <text x="52" y="44" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="bold">Dendrit</text>
+                            <text x="122" y="156" text-anchor="middle" fill="#93c5fd" font-size="9.5" font-weight="bold">Badan Sel &amp; Inti</text>
+
+                            <line x1="205" y1="95" x2="205" y2="62" stroke="#99f6e4" stroke-width="1"/>
+                            <text x="205" y="55" text-anchor="middle" fill="#99f6e4" font-size="9" font-weight="bold">Sel Schwann</text>
+
+                            <line x1="289" y1="125" x2="289" y2="155" stroke="#5eead4" stroke-width="1"/>
+                            <text x="289" y="167" text-anchor="middle" fill="#5eead4" font-size="9.5" font-weight="bold">Selubung Mielin</text>
+
+                            <line x1="331" y1="108" x2="331" y2="62" stroke="#fef08a" stroke-width="1"/>
+                            <text x="331" y="55" text-anchor="middle" fill="#fef08a" font-size="9" font-weight="bold">Nodus Ranvier</text>
+
+                            <line x1="415" y1="112" x2="415" y2="155" stroke="#fbbf24" stroke-width="1"/>
+                            <text x="415" y="167" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="bold">Akson (Neurit)</text>
+
+                            <text x="605" y="60" text-anchor="middle" fill="#fef08a" font-size="9.2" font-weight="bold">Terminal Akson</text>
+                            <text x="605" y="166" text-anchor="middle" fill="#fef08a" font-size="9.2" font-weight="bold">(Sinapsis)</text>
+                        </svg>
+                    </div>
+                `
+            },
+            {
+                svgIcon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+                title: "2. Mekanisme Penghantaran Impuls Saraf (Melalui Akson & Sinapsis)",
+                subtitle: "Polarisasi, depolarisasi, repolarisasi, konduksi saltatori Nodus Ranvier, serta peran neurotransmitter di celah sinapsis",
+                tag: "Impuls Listrik & Sinapsis",
+                html: `
+                    <div class="grid-2" style="margin-bottom: 0.95rem;">
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.3rem;">A. Penghantaran Impuls Melalui Sel Saraf (Potensial Aksi):</strong>
+                            <ul>
+                                <li><strong>1. Keadaan Istirahat (Polarisasi):</strong> Membran akson belum menerima rangsangan; bagian <strong>luar membran bermuatan positif (<code class="mono">Na⁺</code> tinggi)</strong> dan bagian <strong>dalam bermuatan negatif (<code class="mono">K⁺</code> &amp; protein anion)</strong>.</li>
+                                <li><strong>2. Keadaan Terangsang (Depolarisasi):</strong> Rangsangan membuka saluran ion <code class="mono">Na⁺</code> sehingga ion <code class="mono">Na⁺</code> masuk deras ke dalam akson; bagian <strong>dalam menjadi bermuatan positif</strong> dan bagian <strong>luar bermuatan negatif</strong> (terbentuk gelombang impuls listrik).</li>
+                                <li><strong>3. Pemulihan (Repolarisasi):</strong> Saluran <code class="mono">Na⁺</code> menutup dan saluran <code class="mono">K⁺</code> terbuka sehingga ion <code class="mono">K⁺</code> keluar mengembalikan muatan luar positif dan dalam negatif.</li>
+                                <li><strong>Konduksi Saltatori:</strong> Pada akson bermielin, impuls <strong>meloncat dari satu Nodus Ranvier ke Nodus Ranvier berikutnya</strong> sehingga kecepatannya mencapai 100&ndash;120 m/detik.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-amber">
+                            <strong style="color: var(--amber-900); display: block; margin-bottom: 0.3rem;">B. Penghantaran Impuls Melalui Sinapsis (Transmisi Kimiawi):</strong>
+                            <ul>
+                                <li><strong>Pengertian Sinapsis:</strong> Titik temu antara tombol terminal akson neuron prasinapsis dengan dendrit neuron pascasinapsis (atau sel otot) yang dipisahkan oleh <strong>celah sinapsis</strong>.</li>
+                                <li><strong>1. Datangnya Impuls &amp; Ion Kalsium (<code class="mono">Ca²⁺</code>):</strong> Impuls listrik tiba di tombol sinapsis dan memicu masuknya ion <code class="mono">Ca²⁺</code>.</li>
+                                <li><strong>2. Pelepasan Neurotransmitter:</strong> Vesikel sinaptik bergerak melebur ke membran prasinapsis dan melepaskan zat kimia penghantar impuls (<strong>neurotransmitter</strong>, misalnya <em>asetilkolin</em>, <em>dopamin</em>, atau <em>serotonin</em>) ke celah sinapsis.</li>
+                                <li><strong>3. Ikatan pada Reseptor Pascasinapsis:</strong> Neurotransmitter berikatan dengan protein reseptor di dendrit neuron berikutnya sehingga memicu impuls listrik baru (penghantaran berlangsung <strong>satu arah</strong>).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Diagram SVG Celah Sinapsis & Vesikel Neurotransmitter -->
+                    <div class="info-panel-dark">
+                        <div class="panel-head">Diagram Mekanisme Transmisi Impuls Kimiawi pada Celah Sinapsis</div>
+                        <svg viewBox="0 0 650 175" width="100%" height="170">
+                            <!-- Tombol Prasinapsis (Kiri) -->
+                            <path d="M 35 62 L 155 62 Q 225 45 235 88 Q 225 132 155 115 L 35 115 Z" fill="#1e40af" stroke="#93c5fd" stroke-width="2.2"/>
+                            <text x="115" y="45" text-anchor="middle" fill="#93c5fd" font-size="10" font-weight="bold">Tombol Terminal Akson (Prasinapsis)</text>
+                            <text x="95" y="92" text-anchor="middle" fill="#fef08a" font-size="9.5" font-weight="bold">Impuls Listrik &rarr;</text>
+
+                            <!-- Vesikel Sinaptik -->
+                            <circle cx="178" cy="74" r="11" fill="#0d9488" stroke="#99f6e4" stroke-width="1.5"/>
+                            <circle cx="176" cy="72" r="2.2" fill="#fef08a"/><circle cx="181" cy="76" r="2.2" fill="#fef08a"/>
+
+                            <circle cx="195" cy="102" r="11" fill="#0d9488" stroke="#99f6e4" stroke-width="1.5"/>
+                            <circle cx="193" cy="100" r="2.2" fill="#fef08a"/><circle cx="198" cy="104" r="2.2" fill="#fef08a"/>
+
+                            <!-- Celah Sinapsis & Molekul Neurotransmitter -->
+                            <text x="275" y="34" text-anchor="middle" fill="#fef08a" font-size="10" font-weight="bold">Celah Sinapsis</text>
+                            <circle cx="255" cy="72" r="3.5" fill="#f59e0b"/>
+                            <circle cx="272" cy="82" r="3.5" fill="#f59e0b"/>
+                            <circle cx="262" cy="96" r="3.5" fill="#f59e0b"/>
+                            <circle cx="282" cy="106" r="3.5" fill="#f59e0b"/>
+                            <circle cx="268" cy="116" r="3.5" fill="#f59e0b"/>
+
+                            <!-- Membran Pascasinapsis (Kanan) -->
+                            <path d="M 325 45 Q 305 88 325 132 L 435 132 L 435 45 Z" fill="#0f766e" stroke="#99f6e4" stroke-width="2.2"/>
+                            <!-- Reseptor -->
+                            <rect x="308" y="68" width="12" height="10" rx="2" fill="#fef08a"/>
+                            <rect x="306" y="96" width="12" height="10" rx="2" fill="#fef08a"/>
+                            <text x="380" y="34" text-anchor="middle" fill="#99f6e4" font-size="10" font-weight="bold">Dendrit Pascasinapsis</text>
+                            <text x="378" y="92" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="bold">Impuls Baru &rarr;</text>
+
+                            <!-- Keterangan Kanan -->
+                            <line x1="452" y1="20" x2="452" y2="155" stroke="#334155" stroke-width="1.5"/>
+                            <text x="468" y="45" fill="#fef08a" font-size="9.5" font-weight="bold">1. Vesikel Sinaptik:</text>
+                            <text x="475" y="58" fill="#e2e8f0" font-size="8.8">Kantong pembawa neurotransmitter</text>
+                            <text x="468" y="82" fill="#fbbf24" font-size="9.5" font-weight="bold">2. Neurotransmitter:</text>
+                            <text x="475" y="95" fill="#e2e8f0" font-size="8.8">Zat kimia (mis. Asetilkolin) di celah</text>
+                            <text x="468" y="119" fill="#99f6e4" font-size="9.5" font-weight="bold">3. Reseptor Pascasinapsis:</text>
+                            <text x="475" y="132" fill="#e2e8f0" font-size="8.8">Penerima neurotransmitter &rarr; impuls</text>
+                        </svg>
+                    </div>
+                `
+            },
+            {
+                svgIcon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.54Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.54Z"/></svg>`,
+                title: "3. Sistem Saraf Pusat (SSP): Otak, Selaput Meninges & Sumsum Tulang Belakang",
+                subtitle: "4 Lobus Serebrum, Serebelum, Batang Otak, Talamus-Hipotalamus, 3 Lapis Meninges & Medula Spinalis",
+                tag: "Otak & Medula Spinalis",
+                html: `
+                    <div class="grid-2" style="margin-bottom: 0.95rem;">
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.3rem;">1. Bagian-Bagian Utama Otak (Ensefalon):</strong>
+                            <ul>
+                                <li><strong>Otak Besar (Serebrum):</strong> Pusat kecerdasan, ingatan, kesadaran, dan gerak sadar; terbagi menjadi 4 lobus:<br>
+                                &bull; <em>Lobus Frontal (Depan):</em> Pusat berpikir, perencanaan, bicara motorik, kepribadian, dan kendali gerakan otot sadar.<br>
+                                &bull; <em>Lobus Parietal (Ubun-ubun):</em> Pusat sensori kulit (sentuhan, suhu, tekanan, nyeri) dan orientasi ruang.<br>
+                                &bull; <em>Lobus Temporal (Samping):</em> Pusat pendengaran, pemahaman bahasa, penciuman, dan memori jangka panjang.<br>
+                                &bull; <em>Lobus Oksipital (Belakang):</em> Pusat pengolahan impuls penglihatan dari mata.</li>
+                                <li><strong>Otak Kecil (Serebelum):</strong> Mengatur <strong>keseimbangan tubuh, postur, dan koordinasi gerakan otot halus</strong> (misal bersepeda atau menulis).</li>
+                                <li><strong>Batang Otak (Pons &amp; Medula Oblongata):</strong> Medula oblongata mengatur fungsi vital otonom seperti <strong>denyut jantung, laju pernapasan, tekanan darah</strong>, serta refleks menelan, batuk, dan muntah.</li>
+                                <li><strong>Talamus &amp; Hipotalamus:</strong> Talamus sebagai stasiun pemancar impuls sensorik ke korteks; <strong>Hipotalamus</strong> mengatur suhu tubuh, rasa lapar, haus, emosi, dan sekresi hormon hipofisis.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-teal">
+                            <strong style="color: var(--teal-800); display: block; margin-bottom: 0.3rem;">2. Selaput Otak (Meninges) &amp; Sumsum Tulang Belakang:</strong>
+                            <ul>
+                                <li><strong>3 Lapisan Selaput Meninges (dari luar ke dalam):</strong><br>
+                                &bull; <em>Duramater:</em> Lapisan terluar yang tebal, kuat, dan melekat pada tulang tengkorak.<br>
+                                &bull; <em>Arakhnoid:</em> Lapisan tengah menyerupai jaring laba-laba; di bawahnya terdapat ruang subarakhnoid berisi <strong>cairan serebrospinal</strong> peredam benturan.<br>
+                                &bull; <em>Piamater:</em> Lapisan terdalam yang tipis, kaya pembuluh darah, dan menempel langsung pada permukaan otak.</li>
+                                <li><strong>Sumsum Tulang Belakang (Medula Spinalis):</strong><br>
+                                &bull; Berfungsi sebagai penghubung impuls dari/ke otak serta <strong>pusat gerak refleks spinal</strong>.<br>
+                                &bull; <em>Substansi Kelabu (Grisea) di bagian dalam (berbentuk kupu-kupu/huruf H):</em> Tersusun atas badan sel interneuron dan badan sel neuron motorik.<br>
+                                &bull; <em>Substansi Putih (Alba) di bagian luar:</em> Tersusun atas serabut akson bermielin.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Diagram SVG Otak & Penampang Medula Spinalis -->
+                    <div class="info-panel-dark">
+                        <div class="panel-head">Diagram Bagian Otak Manusia &amp; Penampang Melintang Sumsum Tulang Belakang</div>
+                        <svg viewBox="0 0 650 175" width="100%" height="170">
+                            <!-- KIRI: Otak -->
+                            <text x="165" y="20" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="bold">A. Pembagian Utama Otak (Ensefalon)</text>
+                            <!-- Serebrum -->
+                            <path d="M 75 95 C 65 55 115 32 175 35 C 235 38 265 68 255 102 C 245 112 215 108 195 105 C 165 112 105 115 75 95 Z" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/>
+                            <line x1="145" y1="35" x2="140" y2="95" stroke="#93c5fd" stroke-dasharray="3 2"/>
+                            <line x1="205" y1="42" x2="202" y2="102" stroke="#93c5fd" stroke-dasharray="3 2"/>
+                            <text x="110" y="72" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">Frontal</text>
+                            <text x="174" y="65" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">Parietal</text>
+                            <text x="174" y="92" text-anchor="middle" fill="#fde68a" font-size="8.5" font-weight="bold">Temporal</text>
+                            <text x="232" y="80" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">Oksipital</text>
+
+                            <!-- Serebelum -->
+                            <ellipse cx="222" cy="124" rx="28" ry="18" fill="#0d9488" stroke="#99f6e4" stroke-width="1.8"/>
+                            <text x="275" y="127" fill="#99f6e4" font-size="9" font-weight="bold">Serebelum</text>
+
+                            <!-- Batang Otak -->
+                            <path d="M 168 104 L 185 104 L 194 155 L 175 155 Z" fill="#d97706" stroke="#fef08a" stroke-width="1.5"/>
+                            <text x="108" y="148" text-anchor="middle" fill="#fde68a" font-size="9" font-weight="bold">Batang Otak</text>
+
+                            <!-- KANAN: Medula Spinalis -->
+                            <line x1="340" y1="12" x2="340" y2="165" stroke="#334155" stroke-width="1.5"/>
+                            <text x="495" y="20" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="bold">B. Penampang Medula Spinalis</text>
+                            <!-- Substansi Putih (Luar) -->
+                            <ellipse cx="445" cy="95" rx="58" ry="44" fill="#e2e8f0" stroke="#93c5fd" stroke-width="2.5"/>
+                            <!-- Substansi Kelabu (Kupu-kupu Dalam) -->
+                            <path d="M 422 68 Q 434 86 445 86 Q 456 86 468 68 Q 474 95 468 122 Q 456 104 445 104 Q 434 104 422 122 Q 416 95 422 68 Z" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+                            <circle cx="445" cy="95" r="3" fill="#fef08a"/>
+
+                            <line x1="485" y1="66" x2="518" y2="52" stroke="#e2e8f0" stroke-width="1"/>
+                            <text x="522" y="55" fill="#e2e8f0" font-size="9.2" font-weight="bold">Substansi Putih (Luar):</text>
+                            <text x="522" y="67" fill="#cbd5e1" font-size="8.5">Akson bermielin</text>
+
+                            <line x1="464" y1="95" x2="518" y2="95" stroke="#fef08a" stroke-width="1"/>
+                            <text x="522" y="98" fill="#fef08a" font-size="9.2" font-weight="bold">Substansi Kelabu (Dalam):</text>
+                            <text x="522" y="110" fill="#cbd5e1" font-size="8.5">Badan sel saraf (huruf H)</text>
+                        </svg>
+                    </div>
+                `
+            },
+            {
+                svgIcon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V8Z"/><path d="M18 12h4"/><path d="M10 9v6"/><path d="M7 12h6"/></svg>`,
+                title: "4. Sistem Saraf Tepi (SST) & Gerak Sadar vs Gerak Refleks",
+                subtitle: "12 pasang saraf kranial, 31 pasang saraf spinal, Saraf Simpatik vs Parasimpatik & jalur lengkung refleks",
+                tag: "SST, Otonom & Refleks",
+                html: `
+                    <div class="grid-2" style="margin-bottom: 0.95rem;">
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.3rem;">Pembagian Sistem Saraf Tepi (SST):</strong>
+                            <ul>
+                                <li><strong>Berdasarkan Asalnya:</strong> Terdiri atas <strong>12 pasang saraf kranial</strong> (berasal dari otak menuju kepala, leher, serta saraf vagus ke organ dalam) dan <strong>31 pasang saraf spinal</strong> (berasal dari sumsum tulang belakang menuju seluruh tubuh).</li>
+                                <li><strong>Sistem Saraf Somatik (Sadar):</strong> Mengatur gerakan otot rangka secara sadar (misalnya menulis, berjalan, menangkap bola).</li>
+                                <li><strong>Sistem Saraf Otonom (Tak Sadar):</strong> Mengatur kerja otot polos, otot jantung, dan kelenjar secara otomatis; terbagi menjadi <strong>Saraf Simpatik</strong> (siaga/darurat <em>fight-or-flight</em>) dan <strong>Saraf Parasimpatik</strong> (istirahat &amp; pencernaan <em>rest-and-digest</em>) yang bekerja berlawanan (antagonis).</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-amber">
+                            <strong style="color: var(--amber-900); display: block; margin-bottom: 0.3rem;">Perbandingan Jalur Gerak Sadar vs Gerak Refleks:</strong>
+                            <ul>
+                                <li><strong>Gerak Sadar (Melalui Korteks Otak Besar):</strong><br>
+                                <code class="mono">Rangsangan &rarr; Reseptor &rarr; Neuron Sensorik &rarr; Otak (Serebrum) &rarr; Neuron Motorik &rarr; Efektor</code><br>
+                                Contoh: Menulis catatan, mengambil gelas minum, menendang bola ke gawang.</li>
+                                <li><strong>Gerak Refleks Spinal (Melalui Sumsum Tulang Belakang):</strong><br>
+                                <code class="mono">Rangsangan &rarr; Reseptor &rarr; Neuron Sensorik &rarr; Medula Spinalis (Interneuron) &rarr; Neuron Motorik &rarr; Efektor</code><br>
+                                Contoh: Menarik tangan saat menyentuh benda panas, refleks patela (lutut diketuk).</li>
+                                <li><strong>Gerak Refleks Kranial (Melalui Batang Otak / Otak Tengah):</strong><br>
+                                Contoh: Pupil mata mengecil saat terkena cahaya terang, refleks berkedip, refleks batuk dan bersin.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table class="sci-table">
+                            <thead>
+                                <tr>
+                                    <th>Organ Target</th>
+                                    <th>Kerja Saraf Simpatik (Kondisi Panik / Darurat)</th>
+                                    <th>Kerja Saraf Parasimpatik (Kondisi Tenang / Istirahat)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Jantung &amp; Pembuluh Darah</strong></td>
+                                    <td><strong>Mempercepat denyut jantung</strong> &amp; meningkatkan tekanan darah</td>
+                                    <td><strong>Memperlambat denyut jantung</strong> &amp; menormalkan tekanan darah</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Pupil Mata</strong></td>
+                                    <td><strong>Melebarkan pupil</strong> (midriasis) agar cahaya masuk lebih banyak</td>
+                                    <td><strong>Mengecilkan pupil</strong> (miosis) kembali ke ukuran normal</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Saluran Pernapasan (Bronkus)</strong></td>
+                                    <td><strong>Melebarkan bronkus</strong> untuk meningkatkan pasokan oksigen</td>
+                                    <td><strong>Menyempitkan bronkus</strong> kembali normal</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Saluran Pencernaan &amp; Saliva</strong></td>
+                                    <td><strong>Menghambat gerak peristaltik</strong> lambung/usus &amp; mengurangi air liur</td>
+                                    <td><strong>Memacu gerak peristaltik</strong> pencernaan &amp; merangsang sekresi air liur</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Kandung Kemih</strong></td>
+                                    <td><strong>Merelaksasi otot kandung kemih</strong> (menahan buang air kecil)</td>
+                                    <td><strong>Mengontraksikan otot kandung kemih</strong> (memicu buang air kecil)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                `
+            },
+            {
+                svgIcon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`,
+                title: "5. Gangguan, Kelainan & Cara Menjaga Kesehatan Sistem Saraf",
+                subtitle: "Stroke, Epilepsi, Meningitis, Parkinson, Alzheimer, Polio, dampak zat adiktif pada sinapsis & gaya hidup sehat",
+                tag: "Kelainan & Kesehatan Saraf",
+                html: `
+                    <div class="grid-2">
+                        <div class="info-panel-indigo">
+                            <strong style="color: var(--indigo-900); display: block; margin-bottom: 0.3rem;">1. Gangguan &amp; Penyakit pada Sistem Saraf:</strong>
+                            <ul>
+                                <li><strong>Stroke:</strong> Kerusakan jaringan otak akibat <strong>tersumbatnya atau pecahnya pembuluh darah otak</strong> sehingga suplai oksigen terhenti; menyebabkan kelumpuhan separuh tubuh atau gangguan bicara.</li>
+                                <li><strong>Epilepsi (Ayan):</strong> Gangguan aktivitas listrik neuron di otak yang mendadak berlebihan dan tidak terkendali, menimbulkan kejang berulang dan kehilangan kesadaran sementara.</li>
+                                <li><strong>Meningitis:</strong> Peradangan pada selaput pelindung otak dan sumsum tulang belakang (<em>meninges</em>) akibat infeksi bakteri (<em>Neisseria meningitidis</em>) atau virus.</li>
+                                <li><strong>Penyakit Parkinson:</strong> Degenerasi neuron penghasil neurotransmitter <strong>dopamin</strong> di otak tengah sehingga penderita mengalami gemetar (<em>tremor</em>) saat istirahat, otot kaku, dan gerakan melambat.</li>
+                                <li><strong>Penyakit Alzheimer:</strong> Kemunduran progresif fungsi neuron korteks serebrum yang menyebabkan kehilangan daya ingat (pikun berat) dan gangguan berpikir.</li>
+                                <li><strong>Poliomielitis (Polio):</strong> Infeksi virus polio yang merusak badan sel neuron motorik di sumsum tulang belakang sehingga menyebabkan kelumpuhan permanen.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-amber">
+                            <strong style="color: var(--amber-900); display: block; margin-bottom: 0.3rem;">2. Dampak Zat Adiktif di Sinapsis &amp; Langkah Menjaga Kesehatan Saraf:</strong>
+                            <ul>
+                                <li><strong>Pengaruh Zat Psikoaktif terhadap Transmisi Sinapsis:</strong><br>
+                                &bull; <em>Stimulan (Nikotin, Kafein berlebih, Amfetamin):</em> Memacu pelepasan neurotransmitter secara berlebihan sehingga jantung berdebar dan memicu kecanduan.<br>
+                                &bull; <em>Depresan (Alkohol, Morfin/Heroin):</em> Menghambat transmisi impuls di sinapsis sehingga memperlambat kerja sistem saraf pusat, menurunkan kesadaran, dan merusak koordinasi serebelum.<br>
+                                &bull; <em>Halusinogen (Ganja/THC, LSD):</em> Mengacaukan persepsi sensori di korteks serebrum.</li>
+                                <li><strong>Langkah Preventif Menjaga Kesehatan Sistem Saraf:</strong><br>
+                                &bull; Menggunakan <strong>helm standar SNI</strong> saat berkendara motor dan sabuk pengaman untuk mencegah cedera kepala/medula spinalis.<br>
+                                &bull; Tidur cukup (7&ndash;9 jam/hari) untuk pemulihan sel saraf dan konsolidasi memori.<br>
+                                &bull; Mengonsumsi makanan bergizi kaya vitamin B kompleks (B1, B6, B12), asam lemak omega-3, serta melakukan imunisasi polio dan meningitis.<br>
+                                &bull; Menjauhi rokok, alkohol, dan narkoba (NAPZA).</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            }
+        ];
+
+        function renderAccordion() {
+            const container = document.getElementById('accordion-container');
+            container.innerHTML = accordionTopics.map((item, idx) => `
+                <div class="acc-item ${idx === 0 ? 'open' : ''}" id="acc-item-${idx}">
+                    <button class="acc-header" onclick="toggleAccItem(${idx})">
+                        <div class="acc-title-wrap">
+                            <span class="acc-svg-box">${item.svgIcon}</span>
+                            <div>
+                                <h3 style="margin-bottom: 0.1rem;">${item.title}</h3>
+                                <span style="font-size: 0.81rem; color: var(--slate-500);">${item.subtitle}</span>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.65rem;">
+                            <span class="acc-tag">${item.tag}</span>
+                            <span id="acc-arrow-${idx}" style="font-weight: 800; color: var(--indigo-900);">${idx === 0 ? '▲' : '▼'}</span>
+                        </div>
+                    </button>
+                    <div class="acc-body">
+                        ${item.html}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleAccItem(idx) {
+            const item = document.getElementById(`acc-item-${idx}`);
+            const arrow = document.getElementById(`acc-arrow-${idx}`);
+            item.classList.toggle('open');
+            arrow.textContent = item.classList.contains('open') ? '▲' : '▼';
+        }
+
+        let allAccOpen = false;
+        function toggleAllAcc() {
+            allAccOpen = !allAccOpen;
+            document.getElementById('btn-toggle-all-acc').textContent = allAccOpen ? 'Tutup Semua Kartu Materi' : 'Buka Semua Kartu Materi';
+            accordionTopics.forEach((_, idx) => {
+                const item = document.getElementById(`acc-item-${idx}`);
+                const arrow = document.getElementById(`acc-arrow-${idx}`);
+                item.classList.toggle('open', allAccOpen);
+                arrow.textContent = allAccOpen ? '▲' : '▼';
+            });
+        }
+
+        // =========================================================================
+        // 3. TAB 2 - SIMULATOR 1: EKSPLORASI JALUR IMPULS & GERAK SADAR VS REFLEKS
+        // =========================================================================
+        const reflexScenarios = [
+            {
+                id: 0,
+                title: "Skenario 1: Tangan Menyentuh Panci Panas (Refleks Spinal)",
+                typeBadge: "Jenis: Gerak Refleks Spinal",
+                isBrain: false,
+                receptor: "Termoreseptor & nosiseptor (reseptor panas/nyeri kulit jari)",
+                center: "Sumsum Tulang Belakang (Medula Spinalis — Substansi Kelabu)",
+                effector: "Otot bisep lengan atas (berkontraksi menarik tangan menjauh)",
+                latency: "~35 ms (Sangat Cepat)",
+                totalMs: 35,
+                chain: "Suhu Panas → Reseptor Kulit → Neuron Sensorik → Sumsum Tulang Belakang (Interneuron) → Neuron Motorik → Otot Bisep Menarik Tangan",
+                physio: "Impuls nyeri panas dari kulit segera diolah langsung oleh interneuron di sumsum tulang belakang (medula spinalis) tanpa menunggu persetujuan otak besar terlebih dahulu. Mekanisme lengkung refleks singkat ini melindungi jaringan kulit dari luka bakar parah.",
+                stepLabels: [
+                    "Tahap 1 (8 ms): Reseptor panas di kulit jari menerima stimulus suhu tinggi.",
+                    "Tahap 2 (16 ms): Neuron sensorik menghantarkan impuls listrik menuju sumsum tulang belakang.",
+                    "Tahap 3 (24 ms): Interneuron di substansi kelabu Medula Spinalis langsung memproses sinyal darurat.",
+                    "Tahap 4 (30 ms): Neuron motorik membawa perintah kontraksi menuju otot bisep lengan.",
+                    "Tahap 5 (35 ms • Selesai): Efektor otot lengan berkontraksi cepat menarik tangan menjauhi panci panas!"
+                ]
+            },
+            {
+                id: 1,
+                title: "Skenario 2: Lutut Diketuk Palu Refleks (Refleks Patela)",
+                typeBadge: "Jenis: Refleks Regang Monosinaptik",
+                isBrain: false,
+                receptor: "Reseptor regang (muscle spindle) pada tendon patela lutut",
+                center: "Sumsum Tulang Belakang Segmen Lumbal (L2–L4)",
+                effector: "Otot kuadrisep paha (tungkai bawah menendang ke depan)",
+                latency: "~28 ms (Tercepat • Monosinaptik)",
+                totalMs: 28,
+                chain: "Ketukan Palu di Tendon Patela → Reseptor Regang Otot → Neuron Sensorik → Medula Spinalis (Sinapsis Langsung) → Neuron Motorik → Otot Paha Menendang",
+                physio: "Refleks patela adalah contoh refleks monosinaptik paling sederhana karena neuron sensorik bersinapsis langsung dengan neuron motorik di sumsum tulang belakang segmen lumbal. Tes ini digunakan dokter untuk memeriksa keutuhan lengkung refleks tulang belakang.",
+                stepLabels: [
+                    "Tahap 1 (6 ms): Ketukan palu meregangkan tendon patela dan mengaktifkan reseptor regang.",
+                    "Tahap 2 (13 ms): Neuron sensorik mengirimkan impuls aferen masuk melalui akar dorsal medula spinalis.",
+                    "Tahap 3 (19 ms): Terjadi sinapsis langsung di Medula Spinalis segmen lumbal tanpa melewati otak.",
+                    "Tahap 4 (24 ms): Neuron motorik menyalurkan impuls eferen keluar menuju otot paha depan.",
+                    "Tahap 5 (28 ms • Selesai): Efektor otot kuadrisep berkontraksi sehingga kaki menendang ke depan!"
+                ]
+            },
+            {
+                id: 2,
+                title: "Skenario 3: Mata Terkena Kilatan Cahaya Senter (Refleks Kranial)",
+                typeBadge: "Jenis: Gerak Refleks Kranial",
+                isBrain: true,
+                centerShort: "Batang Otak (Otak Tengah)",
+                receptor: "Sel fotoreseptor retina mata",
+                center: "Batang Otak / Otak Tengah (Nukleus Saraf Kranial III / Okulomotor)",
+                effector: "Otot polos sfingter iris mata (pupil mengecil / miosis)",
+                latency: "~45 ms (Refleks Kranial Cepat)",
+                totalMs: 45,
+                chain: "Kilatan Cahaya → Fotoreseptor Retina → Saraf Optik (Sensorik) → Batang Otak (Otak Tengah) → Saraf Okulomotor → Otot Iris (Pupil Mengecil)",
+                physio: "Meskipun pusat integrasinya berada di batang otak (otak tengah), refleks pupil tetap tergolong gerak refleks (tak sadar) karena tidak melibatkan pengolahan keputusan di korteks otak besar. Pupil segera mengecil untuk melindungi retina dari intensitas cahaya berlebih.",
+                stepLabels: [
+                    "Tahap 1 (10 ms): Fotoreseptor retina mata menangkap lonjakan intensitas cahaya senter.",
+                    "Tahap 2 (20 ms): Saraf optik (kranial II) menghantarkan impuls sensorik menuju batang otak.",
+                    "Tahap 3 (30 ms): Pusat refleks di Batang Otak (Otak Tengah) memicu sinyal parasimpatik.",
+                    "Tahap 4 (38 ms): Saraf okulomotor (kranial III) membawa impuls menuju otot melingkar iris.",
+                    "Tahap 5 (45 ms • Selesai): Efektor otot iris berkontraksi sehingga lubang pupil mengecil!"
+                ]
+            },
+            {
+                id: 3,
+                title: "Skenario 4: Melihat Bola Datang Lalu Menangkapnya dengan Sengaja",
+                typeBadge: "Jenis: Gerak Sadar Terkoordinasi",
+                isBrain: true,
+                centerShort: "Korteks Serebrum (Otak Besar)",
+                receptor: "Sel fotoreseptor retina mata",
+                center: "Korteks Otak Besar (Lobus Oksipital → Lobus Frontal) & Serebelum",
+                effector: "Otot-otot rangka lengan dan jari tangan (menangkap bola)",
+                latency: "~240 ms (Pengolahan Sadar di Otak)",
+                totalMs: 240,
+                chain: "Bola Datang → Retina Mata → Neuron Sensorik → Korteks Otak Besar (Oksipital & Frontal) → Medula Spinalis → Neuron Motorik → Otot Tangan Menangkap",
+                physio: "Gerak sadar memerlukan waktu lebih lama (~240 ms) dibanding gerak refleks karena impuls visual harus dianalisis terlebih dahulu di lobus oksipital, diputuskan strateginya di lobus frontal otak besar, dikoordinasikan oleh serebelum, baru dikirim lewat medula spinalis ke otot tangan.",
+                stepLabels: [
+                    "Tahap 1 (35 ms): Retina mata mendeteksi bayangan dan kecepatan bola yang meluncur mendekat.",
+                    "Tahap 2 (85 ms): Saraf optik mengirim sinyal visual menuju Korteks Otak Besar (Lobus Oksipital).",
+                    "Tahap 3 (150 ms): Lobus Frontal Otak Besar mengambil keputusan sadar & Serebelum mengatur koordinasi.",
+                    "Tahap 4 (205 ms): Perintah motorik turun melalui medula spinalis dan neuron motorik menuju lengan.",
+                    "Tahap 5 (240 ms • Selesai): Efektor otot lengan & jari berkontraksi tepat waktu menangkap bola!"
+                ]
+            }
+        ];
+
+        let activeScenIdx = 0;
+        let animStage = 0; // 0 = idle, 1..5 = active step
+        let animTimer = null;
+
+        function selectScenario(idx) {
+            if (animTimer) {
+                clearInterval(animTimer);
+                animTimer = null;
+            }
+            activeScenIdx = idx;
+            animStage = 0;
+            document.getElementById('btn-trigger-impulse').disabled = false;
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`scen-btn-${i}`).classList.toggle('active', i === idx);
+            }
+            updateReflexUI();
+        }
+
+        function triggerImpulseAnimation() {
+            if (animTimer) clearInterval(animTimer);
+            const scen = reflexScenarios[activeScenIdx];
+            animStage = 1;
+            document.getElementById('btn-trigger-impulse').disabled = true;
+            updateReflexUI();
+
+            animTimer = setInterval(() => {
+                animStage++;
+                if (animStage <= 5) {
+                    updateReflexUI();
+                }
+                if (animStage >= 5) {
+                    clearInterval(animTimer);
+                    animTimer = null;
+                    document.getElementById('btn-trigger-impulse').disabled = false;
+                }
+            }, 680);
+        }
+
+        function updateReflexUI() {
+            const scen = reflexScenarios[activeScenIdx];
+            document.getElementById('sim-scen-title').textContent = scen.title;
+            document.getElementById('sim-type-badge').textContent = scen.typeBadge;
+            document.getElementById('m-receptor').textContent = scen.receptor;
+            document.getElementById('m-center').textContent = scen.center;
+            document.getElementById('m-effector').textContent = scen.effector;
+            document.getElementById('m-latency').textContent = scen.latency;
+            document.getElementById('m-pathway-chain').textContent = scen.chain;
+            document.getElementById('m-physio-detail').textContent = scen.physio;
+
+            const currentMs = animStage === 0 ? 0 : Math.round((animStage / 5) * scen.totalMs);
+            document.getElementById('impulse-time-badge').textContent = `Waktu Tempuh: ${currentMs} ms`;
+
+            if (animStage === 0) {
+                document.getElementById('anim-step-text').textContent = 'Klik "Kirim Rangsangan (Picu Impuls!)" untuk menjalankan animasi lintasan impuls.';
+                document.getElementById('sim-live-log').innerHTML = `<strong>Lintasan Aktif:</strong> ${scen.chain}`;
+            } else {
+                const msg = scen.stepLabels[animStage - 1];
+                document.getElementById('anim-step-text').textContent = msg;
+                document.getElementById('sim-live-log').innerHTML = `<strong>⚡ Status Impuls (${currentMs} ms):</strong> ${msg}`;
+            }
+
+            renderReflexSVG(scen, animStage);
+        }
+
+        function renderReflexSVG(scen, stage) {
+            const c1 = stage >= 1 ? '#f59e0b' : '#334155'; // Reseptor
+            const c2 = stage >= 2 ? '#38bdf8' : '#334155'; // Neuron Sensorik
+            const c3 = stage >= 3 ? '#14b8a6' : '#1e293b'; // Pusat Integrasi
+            const c4 = stage >= 4 ? '#a855f7' : '#334155'; // Neuron Motorik
+            const c5 = stage >= 5 ? '#22c55e' : '#334155'; // Efektor
+
+            const centerTitle = scen.isBrain ? scen.centerShort : 'Sumsum Tulang Belakang';
+            const centerSub = scen.isBrain ? '(Ensefalon / Otak)' : '(Medula Spinalis)';
+            const bypassBanner = scen.isBrain
+                ? `<rect x="175" y="18" width="210" height="24" rx="6" fill="rgba(37,99,235,0.35)" stroke="#60a5fa"/><text x="280" y="34" text-anchor="middle" fill="#93c5fd" font-size="9.5" font-weight="bold">Jalur Melalui Pusat Otak (${scen.centerShort})</text>`
+                : `<rect x="165" y="18" width="230" height="24" rx="6" fill="rgba(20,184,166,0.3)" stroke="#2dd4bf"/><text x="280" y="34" text-anchor="middle" fill="#99f6e4" font-size="9.5" font-weight="bold">Lengkung Refleks Spinal (Bypass Otak Besar)</text>`;
+
+            document.getElementById('reflex-sim-svg').innerHTML = `
+                ${bypassBanner}
+
+                <!-- Garis Jalur Sensorik (Atas Kiri ke Tengah) -->
+                <path d="M 110 112 Q 185 68 242 98" fill="none" stroke="${c2}" stroke-width="5" stroke-linecap="round"/>
+                <polygon points="242,92 252,102 237,104" fill="${c2}"/>
+                <text x="168" y="68" text-anchor="middle" fill="${stage >= 2 ? '#7dd3fc' : '#94a3b8'}" font-size="9.5" font-weight="bold">2. Neuron Sensorik</text>
+
+                <!-- Garis Jalur Motorik (Tengah ke Bawah Kanan) -->
+                <path d="M 318 118 Q 375 152 448 118" fill="none" stroke="${c4}" stroke-width="5" stroke-linecap="round"/>
+                <polygon points="445,112 458,114 450,124" fill="${c4}"/>
+                <text x="392" y="155" text-anchor="middle" fill="${stage >= 4 ? '#d8b4fe' : '#94a3b8'}" font-size="9.5" font-weight="bold">4. Neuron Motorik</text>
+
+                <!-- Node 1: Reseptor (Kiri) -->
+                <rect x="20" y="92" width="95" height="62" rx="12" fill="${c1}" stroke="#fef08a" stroke-width="${stage === 1 ? 3 : 1.5}"/>
+                <text x="67" y="116" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="bold">1. RESEPTOR</text>
+                <text x="67" y="131" text-anchor="middle" fill="#fef9c3" font-size="8.2">Penerima</text>
+                <text x="67" y="142" text-anchor="middle" fill="#fef9c3" font-size="8.2">Rangsangan</text>
+
+                <!-- Node 3: Pusat Integrasi (Tengah) -->
+                <rect x="215" y="76" width="130" height="74" rx="15" fill="${c3}" stroke="#99f6e4" stroke-width="${stage === 3 ? 3 : 1.8}"/>
+                <text x="280" y="101" text-anchor="middle" fill="#fef08a" font-size="9.5" font-weight="bold">3. PUSAT INTEGRASI</text>
+                <text x="280" y="117" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="bold">${centerTitle}</text>
+                <text x="280" y="131" text-anchor="middle" fill="#ccfbf1" font-size="8.2">${centerSub}</text>
+
+                <!-- Node 5: Efektor (Kanan) -->
+                <rect x="445" y="92" width="95" height="62" rx="12" fill="${c5}" stroke="#bbf7d0" stroke-width="${stage === 5 ? 3 : 1.5}"/>
+                <text x="492" y="116" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="bold">5. EFEKTOR</text>
+                <text x="492" y="131" text-anchor="middle" fill="#dcfce7" font-size="8.2">Otot / Kelenjar</text>
+                <text x="492" y="142" text-anchor="middle" fill="#dcfce7" font-size="8.2">Pelaksana Gerak</text>
+
+                <!-- Indikator Progress 5 Tahap di Bawah -->
+                <rect x="25" y="195" width="510" height="62" rx="10" fill="rgba(30,41,59,0.85)" stroke="#334155"/>
+                <text x="280" y="214" text-anchor="middle" fill="#fef08a" font-size="9.5" font-weight="bold">Alur Konduksi Impuls Saraf (1 &rarr; 2 &rarr; 3 &rarr; 4 &rarr; 5)</text>
+                <text x="80" y="238" text-anchor="middle" fill="${stage >= 1 ? '#fbbf24' : '#64748b'}" font-size="9" font-weight="bold">[1] Reseptor</text>
+                <text x="180" y="238" text-anchor="middle" fill="${stage >= 2 ? '#38bdf8' : '#64748b'}" font-size="9" font-weight="bold">[2] Sensorik</text>
+                <text x="285" y="238" text-anchor="middle" fill="${stage >= 3 ? '#2dd4bf' : '#64748b'}" font-size="9" font-weight="bold">[3] Pusat Saraf</text>
+                <text x="390" y="238" text-anchor="middle" fill="${stage >= 4 ? '#c084fc' : '#64748b'}" font-size="9" font-weight="bold">[4] Motorik</text>
+                <text x="485" y="238" text-anchor="middle" fill="${stage >= 5 ? '#4ade80' : '#64748b'}" font-size="9" font-weight="bold">[5] Efektor</text>
+            `;
+        }
+
+        // =========================================================================
+        // 4. TAB 2 - SIMULATOR 2: PETA OTAK INTERAKTIF (MODE A) & 8 KASUS (MODE B)
+        // =========================================================================
+        const brainPartsData = [
+            {
+                id: 'frontal',
+                label: "1. Lobus Frontal",
+                title: "1. Lobus Frontal (Otak Besar Bagian Depan)",
+                func: "Mengendalikan gerakan otot rangka secara sadar (korteks motorik primer), kemampuan berpikir logis, perencanaan, pengambilan keputusan, emosi sosial, serta pusat bicara motorik (area Broca).",
+                damage: "Cedera pada lobus frontal dapat menyebabkan kelumpuhan otot sadar pada sisi tubuh berlawanan, perubahan kepribadian drastis, kesulitan mengambil keputusan, atau afasia motorik (sulit mengucapkan kata)."
+            },
+            {
+                id: 'parietal',
+                label: "2. Lobus Parietal",
+                title: "2. Lobus Parietal (Otak Besar Bagian Atas / Ubun-Ubun)",
+                func: "Pusat pengolahan impuls sensorik dari kulit dan otot (korteks somatosensorik) meliputi rasa sentuhan, tekanan, suhu panas/dingin, rasa nyeri, serta kesadaran posisi ruang tubuh.",
+                damage: "Kerusakan pada lobus parietal menyebabkan hilangnya kepekaan rasa sentuhan, suhu, atau nyeri pada kulit (mati rasa/baal) serta gangguan mengenali objek melalui rabaan."
+            },
+            {
+                id: 'temporal',
+                label: "3. Lobus Temporal",
+                title: "3. Lobus Temporal (Otak Besar Bagian Samping)",
+                func: "Pusat pengolahan impuls pendengaran (korteks auditori), pemahaman bahasa lisan dan tulisan (area Wernicke), indra penciuman, serta pembentukan memori jangka panjang (hipokampus).",
+                damage: "Kerusakan lobus temporal mengakibatkan gangguan pendengaran (tuli kortikal meskipun telinga sehat), kesulitan memahami makna pembicaraan orang lain, serta gangguan daya ingat."
+            },
+            {
+                id: 'oksipital',
+                label: "4. Lobus Oksipital",
+                title: "4. Lobus Oksipital (Otak Besar Bagian Belakang)",
+                func: "Pusat pengolahan utama impuls penglihatan (korteks visual primer) yang menerima sinyal saraf optik dari retina mata untuk mengenali bentuk, warna, dan gerak objek.",
+                damage: "Benturan keras pada kepala bagian belakang (lobus oksipital) dapat menyebabkan kebutaan kortikal (tidak dapat melihat/mengenali objek) meskipun bola mata dan saraf mata dalam kondisi sehat."
+            },
+            {
+                id: 'serebelum',
+                label: "5. Serebelum (Otak Kecil)",
+                title: "5. Serebelum (Otak Kecil di Bagian Belakang Bawah)",
+                func: "Mengatur keseimbangan tubuh, mempertahankan postur tegak, serta mengoordinasikan ketepatan dan kehalusan gerakan otot rangka (seperti berjalan lurus, menulis, bermain musik, dan bersepeda).",
+                damage: "Cedera serebelum menyebabkan ataksia, yaitu kehilangan keseimbangan tubuh, berjalan sempoyongan seperti orang mabuk, tangan gemetar saat meraih benda, dan gerakan otot menjadi kaku/tidak terkoordinasi."
+            },
+            {
+                id: 'medula',
+                label: "6. Batang Otak (Medula Oblongata)",
+                title: "6. Batang Otak (Pons & Medula Oblongata)",
+                func: "Pusat pengendali fungsi otonom vital bagi kelangsungan hidup, meliputi pengaturan frekuensi denyut jantung, irama pernapasan, tekanan darah, serta refleks menelan, batuk, bersin, dan muntah.",
+                damage: "Kerusakan pada medula oblongata sangat fatal dan mengancam nyawa karena dapat menghentikan denyut jantung dan gerakan pernapasan secara mendadak."
+            },
+            {
+                id: 'hipotalamus',
+                label: "7. Hipotalamus",
+                title: "7. Hipotalamus (Dasar Otak Depan / Diensefalon)",
+                func: "Pusat pengaturan homeostasis tubuh: menjaga suhu tubuh tetap stabil (~36,5–37 °C), mengatur rasa lapar, haus, siklus tidur, emosi, serta mengendalikan kelenjar hipofisis (sistem endokrin).",
+                damage: "Gangguan hipotalamus menyebabkan ketidakmampuan tubuh mengatur suhu (demam tinggi atau hipotermia), gangguan nafsu makan/haus ekstrem, serta ketidakseimbangan hormon."
+            }
+        ];
+
+        let selectedBrainId = 'frontal';
+
+        function switchSim2Mode(mode) {
+            document.getElementById('sim2-mode-a').classList.toggle('active', mode === 'A');
+            document.getElementById('sim2-mode-b').classList.toggle('active', mode === 'B');
+            document.getElementById('sim2-panel-a').style.display = mode === 'A' ? 'block' : 'none';
+            document.getElementById('sim2-panel-b').style.display = mode === 'B' ? 'block' : 'none';
+        }
+
+        function selectBrainPart(id) {
+            selectedBrainId = id;
+            renderBrainMap();
+        }
+
+        function renderBrainMap() {
+            const btnContainer = document.getElementById('brain-btn-list');
+            btnContainer.innerHTML = brainPartsData.map(p => `
+                <button class="brain-part-btn ${p.id === selectedBrainId ? 'active' : ''}" onclick="selectBrainPart('${p.id}')">
+                    ${p.label}
+                </button>
+            `).join('');
+
+            const activePart = brainPartsData.find(p => p.id === selectedBrainId);
+            document.getElementById('brain-part-title').textContent = activePart.title;
+            document.getElementById('brain-part-func').textContent = activePart.func;
+            document.getElementById('brain-part-damage').textContent = activePart.damage;
+
+            const fillOf = (id, baseColor) => id === selectedBrainId ? '#f59e0b' : baseColor;
+            const strokeOf = (id) => id === selectedBrainId ? '#fef08a' : '#93c5fd';
+
+            document.getElementById('brain-map-svg').innerHTML = `
+                <!-- Lobus Frontal -->
+                <path d="M 85 155 C 72 88 135 42 225 44 L 220 142 C 165 148 118 158 85 155 Z"
+                      fill="${fillOf('frontal', '#1d4ed8')}" stroke="${strokeOf('frontal')}" stroke-width="2.5"
+                      style="cursor: pointer;" onclick="selectBrainPart('frontal')"/>
+                <text x="155" y="102" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold" pointer-events="none">Lobus Frontal</text>
+
+                <!-- Lobus Parietal -->
+                <path d="M 225 44 C 292 44 345 62 372 95 L 332 135 L 220 122 Z"
+                      fill="${fillOf('parietal', '#2563eb')}" stroke="${strokeOf('parietal')}" stroke-width="2.5"
+                      style="cursor: pointer;" onclick="selectBrainPart('parietal')"/>
+                <text x="292" y="88" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold" pointer-events="none">Lobus Parietal</text>
+
+                <!-- Lobus Temporal -->
+                <path d="M 185 135 L 332 135 L 335 178 C 280 185 210 182 185 162 Z"
+                      fill="${fillOf('temporal', '#0284c7')}" stroke="${strokeOf('temporal')}" stroke-width="2.5"
+                      style="cursor: pointer;" onclick="selectBrainPart('temporal')"/>
+                <text x="262" y="162" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="bold" pointer-events="none">Lobus Temporal</text>
+
+                <!-- Lobus Oksipital -->
+                <path d="M 372 95 C 408 118 415 156 385 178 L 335 178 L 332 135 Z"
+                      fill="${fillOf('oksipital', '#3b82f6')}" stroke="${strokeOf('oksipital')}" stroke-width="2.5"
+                      style="cursor: pointer;" onclick="selectBrainPart('oksipital')"/>
+                <text x="372" y="148" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="bold" pointer-events="none">Oksipital</text>
+
+                <!-- Hipotalamus -->
+                <ellipse cx="225" cy="175" rx="28" ry="15"
+                         fill="${fillOf('hipotalamus', '#7c3aed')}" stroke="${strokeOf('hipotalamus')}" stroke-width="2.2"
+                         style="cursor: pointer;" onclick="selectBrainPart('hipotalamus')"/>
+                <text x="142" y="198" text-anchor="middle" fill="#d8b4fe" font-size="9.5" font-weight="bold" pointer-events="none">Hipotalamus &rarr;</text>
+
+                <!-- Serebelum (Otak Kecil) -->
+                <ellipse cx="348" cy="212" rx="46" ry="28"
+                         fill="${fillOf('serebelum', '#0d9488')}" stroke="${strokeOf('serebelum')}" stroke-width="2.5"
+                         style="cursor: pointer;" onclick="selectBrainPart('serebelum')"/>
+                <text x="348" y="216" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="bold" pointer-events="none">Serebelum</text>
+
+                <!-- Batang Otak (Medula Oblongata) -->
+                <path d="M 248 182 L 282 182 L 296 262 L 264 262 Z"
+                      fill="${fillOf('medula', '#b45309')}" stroke="${strokeOf('medula')}" stroke-width="2.5"
+                      style="cursor: pointer;" onclick="selectBrainPart('medula')"/>
+                <text x="195" y="242" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="bold" pointer-events="none">Batang Otak &rarr;</text>
+            `;
+        }
+
+        // Mode B: Tantangan Kuis Cepat 8 Studi Kasus Klinis & Otonom
+        const neuroCasesData = [
+            {
+                id: 1,
+                title: "Kasus 1: Gangguan Keseimbangan & Jalan Sempoyongan",
+                desc: "Pasca kecelakaan ringan di kepala belakang bagian bawah, seorang pasien berjalan sempoyongan, sulit menjaga keseimbangan saat berdiri satu kaki, dan tangannya gemetar saat menuang air ke gelas.",
+                opts: ["Serebelum (Otak Kecil)", "Lobus Oksipital", "Saraf Simpatik", "Hipotalamus"],
+                ans: "Serebelum (Otak Kecil)",
+                exp: "Serebelum (otak kecil) berfungsi mengatur keseimbangan tubuh, postur, dan koordinasi gerakan otot halus."
+            },
+            {
+                id: 2,
+                title: "Kasus 2: Pupil Mata Melebar & Jantung Berdebar Saat Terkejut",
+                desc: "Ketika tiba-tiba mendengar suara petir menggelegar di malam hari, pupil mata siswa melebar, denyut jantung berdetak cepat, dan napasnya memburu.",
+                opts: ["Saraf Simpatik", "Saraf Parasimpatik", "Lobus Parietal", "Serebelum"],
+                ans: "Saraf Simpatik",
+                exp: "Saraf Simpatik aktif pada situasi panik/darurat (fight-or-flight) sehingga mempercepat denyut jantung, melebarkan bronkus, dan melebarkan pupil mata."
+            },
+            {
+                id: 3,
+                title: "Kasus 3: Kehilangan Penglihatan Meskipun Bola Mata Sehat",
+                desc: "Setelah mengalami benturan keras pada tulang tengkorak bagian paling belakang, seorang pasien tidak dapat mengenali objek yang dilihatnya padahal struktur kornea, lensa, dan retina matanya sehat.",
+                opts: ["Lobus Oksipital", "Lobus Temporal", "Medula Oblongata", "Lobus Frontal"],
+                ans: "Lobus Oksipital",
+                exp: "Lobus Oksipital di otak besar bagian belakang merupakan pusat pengolahan impuls penglihatan dari saraf optik."
+            },
+            {
+                id: 4,
+                title: "Kasus 4: Pengaturan Suhu Tubuh (Demam) & Rasa Haus",
+                desc: "Saat tubuh berada di lingkungan terik, bagian otak tertentu memicu kelenjar keringat aktif serta memunculkan rasa haus agar homeostasis suhu tubuh tetap 37 °C.",
+                opts: ["Hipotalamus", "Serebelum", "Lobus Oksipital", "Saraf Parasimpatik"],
+                ans: "Hipotalamus",
+                exp: "Hipotalamus berperan sebagai termostat alami tubuh yang mengatur suhu tubuh, rasa haus, lapar, dan emosi."
+            },
+            {
+                id: 5,
+                title: "Kasus 5: Denyut Jantung Melambat & Pencernaan Aktif Setelah Makan",
+                desc: "Saat beristirahat santai setelah makan siang, denyut jantung melambat tenang, air liur disekresikan, dan gerak peristaltik lambung meningkat.",
+                opts: ["Saraf Parasimpatik", "Saraf Simpatik", "Lobus Frontal", "Medula Spinalis"],
+                ans: "Saraf Parasimpatik",
+                exp: "Saraf Parasimpatik bekerja saat tubuh rileks (rest-and-digest), memperlambat denyut jantung dan merangsang aktivitas pencernaan."
+            },
+            {
+                id: 6,
+                title: "Kasus 6: Gangguan Pusat Pernapasan & Denyut Jantung Otomatis",
+                desc: "Cedera berat pada bagian pangkal batang otak yang menyambung langsung ke sumsum tulang belakang sangat berbahaya karena dapat menghentikan irama napas dan detak jantung.",
+                opts: ["Medula Oblongata", "Lobus Parietal", "Lobus Temporal", "Lobus Oksipital"],
+                ans: "Medula Oblongata",
+                exp: "Medula Oblongata (sumsum lanjutan pada batang otak) mengatur fungsi otonom vital seperti denyut jantung dan laju pernapasan."
+            },
+            {
+                id: 7,
+                title: "Kasus 7: Hilangnya Kepekaan Rasa Sentuhan & Suhu pada Kulit",
+                desc: "Kerusakan pada area korteks otak besar bagian ubun-ubun menyebabkan pasien tidak mampu merasakan sentuhan halus maupun perbedaan suhu panas-dingin pada telapak tangannya.",
+                opts: ["Lobus Parietal", "Lobus Oksipital", "Serebelum", "Hipotalamus"],
+                ans: "Lobus Parietal",
+                exp: "Lobus Parietal memiliki korteks somatosensorik yang mengolah impuls sentuhan, tekanan, suhu, dan nyeri dari kulit."
+            },
+            {
+                id: 8,
+                title: "Kasus 8: Perlambatan Loncatan Impuls Akibat Rusaknya Selubung Mielin",
+                desc: "Pada penyakit demielinisasi saraf, lapisan lemak pelindung akson rusak sehingga impuls listrik tidak lagi meloncat cepat antar celah akson.",
+                opts: ["Selubung Mielin & Nodus Ranvier", "Badan Sel & Dendrit", "Selaput Duramater", "Lobus Temporal"],
+                ans: "Selubung Mielin & Nodus Ranvier",
+                exp: "Selubung mielin memaksa impuls listrik meloncat dari satu Nodus Ranvier ke nodus berikutnya (konduksi saltatori) sehingga menghantarkan impuls jauh lebih cepat."
+            }
+        ];
+
+        let neuroUserAnswers = new Array(neuroCasesData.length).fill(null);
+
+        function renderNeuroChallenge() {
+            const grid = document.getElementById('neuro-challenge-grid');
+            let rightCount = 0;
+            let doneCount = 0;
+
+            grid.innerHTML = neuroCasesData.map((item, idx) => {
+                const picked = neuroUserAnswers[idx];
+                const isDone = picked !== null;
+                const isOk = picked === item.ans;
+                if (isDone) doneCount++;
+                if (isOk) rightCount++;
+
+                return `
+                    <div class="case-card ${isDone ? (isOk ? 'solved-ok' : 'solved-bad') : ''}">
+                        <div>
+                            <strong style="font-size: 0.9rem; color: var(--indigo-950); display: block; margin-bottom: 0.25rem;">${item.title}</strong>
+                            <p style="font-size: 0.81rem; color: var(--slate-700);">${item.desc}</p>
+                        </div>
+
+                        <div class="neuro-btn-grid">
+                            ${item.opts.map(opt => {
+                                let cls = 'cls-chip-btn';
+                                if (isDone) {
+                                    if (opt === item.ans) cls += ' picked-ok';
+                                    else if (opt === picked) cls += ' picked-bad';
+                                }
+                                return `<button class="${cls}" onclick="pickNeuroCase(${idx}, '${opt}')" ${isDone ? 'disabled' : ''}>${opt}</button>`;
+                            }).join('')}
+                        </div>
+
+                        ${isDone ? `
+                            <p style="font-size: 0.79rem; font-weight: 600; color: ${isOk ? '#115e59' : '#991b1b'}; background: rgba(255,255,255,0.82); padding: 0.45rem 0.65rem; border-radius: 8px;">
+                                ${isOk ? '✅ Tepat!' : `❌ Kurang tepat (Kunci: ${item.ans}).`} ${item.exp}
+                            </p>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('neuro-score-lbl').textContent = `${rightCount} / 8 benar`;
+            document.getElementById('neuro-done-lbl').textContent = `(Terjawab: ${doneCount} dari 8)`;
+        }
+
+        function pickNeuroCase(idx, val) {
+            neuroUserAnswers[idx] = val;
+            renderNeuroChallenge();
+        }
+
+        function resetNeuroChallenge() {
+            neuroUserAnswers = new Array(neuroCasesData.length).fill(null);
+            renderNeuroChallenge();
+        }
+
+        // =========================================================================
+        // 5. TAB 3 - CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL URAIAN / HOTS)
+        // =========================================================================
+        const examplesData = [
+            {
+                num: 1,
+                topic: "Analisis Perbedaan Jalur Gerak Refleks Spinal vs Gerak Sadar",
+                q: "Perhatikan dua peristiwa berikut dalam kehidupan sehari-hari:\n• Peristiwa A: Jari tangan Andi secara tidak sengaja menyentuh ujung setrika listrik yang panas sehingga tangannya langsung tertarik menjauh dalam waktu sekejap.\n• Peristiwa B: Andi melihat segelas air mineral di atas meja, lalu mengulurkan tangannya untuk mengambil dan meminum air tersebut.\nTuliskan urutan lintasan impuls saraf pada Peristiwa A dan Peristiwa B secara lengkap, serta jelaskan mengapa respons pada Peristiwa A berlangsung jauh lebih cepat dibandingkan Peristiwa B!",
+                diketahui: "• Peristiwa A: Tangan menarik diri saat menyentuh setrika panas (Gerak Refleks Spinal).\n• Peristiwa B: Mengambil dan meminum segelas air di meja (Gerak Sadar).",
+                konsep: "Perbedaan utama gerak refleks dan gerak sadar terletak pada pusat integrasi pengolah impuls (sumsum tulang belakang vs korteks otak besar).",
+                langkah: "1. Urutan Lintasan Impuls Peristiwa A (Gerak Refleks Spinal):\n   Rangsangan panas → Reseptor kulit (termoreseptor/nosiseptor) → Neuron Sensorik → Sumsum Tulang Belakang (Interneuron) → Neuron Motorik → Efektor (Otot lengan menarik tangan).\n\n2. Urutan Lintasan Impuls Peristiwa B (Gerak Sadar):\n   Rangsangan cahaya bayangan gelas → Reseptor mata (retina) → Neuron Sensorik (saraf optik) → Korteks Otak Besar (Serebrum) → Sumsum Tulang Belakang → Neuron Motorik → Efektor (Otot lengan & jari mengambil gelas).\n\n3. Alasan Peristiwa A Jauh Lebih Cepat:\n   Pada Peristiwa A, impuls dari neuron sensorik langsung diteruskan melalui interneuron di sumsum tulang belakang (medula spinalis) ke neuron motorik tanpa harus naik menuju korteks otak besar untuk dipertimbangkan terlebih dahulu, sehingga lintasan lebih pendek dan waktu tempuhnya hanya sekitar 30–40 milidetik.",
+                akhir: "Peristiwa A = Refleks Spinal (melalui Medula Spinalis, sangat cepat) | Peristiwa B = Gerak Sadar (melalui Korteks Otak Besar, memerlukan pengolahan kesadaran)"
+            },
+            {
+                num: 2,
+                topic: "Diagnosis Kerusakan Bagian Otak Berdasarkan Gejala Klinis Pasien",
+                q: "Dua orang pasien mengalami gangguan neurologis setelah cedera kepala dengan gejala berikut:\n• Pasien X: Mengalami kehilangan keseimbangan tubuh saat berdiri, berjalan sempoyongan, dan kesulitan mengoordinasikan gerakan tangan saat mengancingkan baju.\n• Pasien Y: Mengalami kebutaan (tidak dapat melihat benda di depannya), padahal pemeriksaan dokter mata menunjukkan kornea, lensa, retina, dan saraf mata dalam keadaan normal.\nIdentifikasilah bagian otak mana yang mengalami gangguan pada Pasien X dan Pasien Y beserta alasan fisiologisnya!",
+                diketahui: "• Pasien X: Kehilangan keseimbangan tubuh, jalan sempoyongan, koordinasi otot halus terganggu.\n• Pasien Y: Tidak dapat melihat meskipun struktur mata dan saraf optik normal.",
+                konsep: "Spesialisasi fungsi bagian-bagian otak: Serebelum mengatur keseimbangan & koordinasi motorik, sedangkan Lobus Oksipital Serebrum mengolah impuls penglihatan.",
+                langkah: "1. Analisis Klinis Pasien X:\n   • Bagian otak yang mengalami gangguan: Otak Kecil (Serebelum).\n   • Alasan fisiologis: Serebelum berfungsi mengintegrasikan informasi proprioseptif dari otot/sendi serta telinga dalam untuk mengatur keseimbangan tubuh, mempertahankan postur, dan mengoordinasikan ketepatan gerakan otot rangka.\n\n2. Analisis Klinis Pasien Y:\n   • Bagian otak yang mengalami gangguan: Otak Besar (Serebrum) bagian Lobus Oksipital (belakang).\n   • Alasan fisiologis: Impuls cahaya dari retina mata dihantarkan oleh saraf optik menuju korteks visual primer di lobus oksipital untuk diterjemahkan menjadi persepsi penglihatan. Jika lobus oksipital rusak, otak gagal memaknai sinyal visual tersebut.",
+                akhir: "Pasien X mengalami kerusakan pada Serebelum (Otak Kecil) | Pasien Y mengalami kerusakan pada Serebrum bagian Lobus Oksipital"
+            },
+            {
+                num: 3,
+                topic: "Perbandingan Kerja Saraf Simpatik & Parasimpatik Saat Kondisi Darurat vs Istirahat",
+                q: "Saat seorang siswa harus maju berpidato di depan ratusan peserta upacara tanpa persiapan matang, ia merasakan jantungnya berdebar kencang, napasnya cepat, mulut terasa kering, dan telapak tangan berkeringat. Setelah selesai berpidato dan duduk beristirahat tenang sambil minum air, detak jantung dan napasnya perlahan kembali normal. Jelaskan pembagian sistem saraf otonom yang bekerja pada kedua kondisi tersebut beserta pengaruhnya pada 3 organ tubuh!",
+                diketahui: "• Kondisi 1 (Saat gugup/darurat berpidato): Jantung berdebar, napas cepat, mulut kering.\n• Kondisi 2 (Setelah selesai & istirahat tenang): Detak jantung dan napas kembali normal.",
+                konsep: "Sistem Saraf Otonom terbagi menjadi Saraf Simpatik (siaga/darurat) dan Saraf Parasimpatik (istirahat/pemulihan) yang bekerja secara antagonis (berlawanan).",
+                langkah: "1. Kondisi 1 (Saat Gugup/Darurat) — Didominasi Saraf Simpatik:\n   • Jantung: Memacu frekuensi dan kekuatan denyut jantung (takikardia) untuk meningkatkan aliran darah ke otot dan otak.\n   • Paru-paru (Bronkus): Melebarkan saluran bronkus agar pertukaran oksigen meningkat.\n   • Kelenjar Ludah & Pencernaan: Menghambat sekresi air liur (mulut terasa kering) dan memperlambat gerak peristaltik pencernaan.\n\n2. Kondisi 2 (Saat Istirahat Tenang) — Didominasi Saraf Parasimpatik:\n   • Jantung: Memperlambat denyut jantung kembali ke irama istirahat normal.\n   • Paru-paru (Bronkus): Menyempitkan kembali saluran bronkus ke ukuran normal.\n   • Kelenjar Ludah & Pencernaan: Merangsang kembali produksi air liur dan mengaktifkan gerak peristaltik lambung/usus.",
+                akhir: "Kondisi gugup diatur oleh Saraf Simpatik (memacu jantung & melebarkan bronkus), sedangkan kondisi tenang dipulihkan oleh Saraf Parasimpatik"
+            },
+            {
+                num: 4,
+                topic: "Peran Selubung Mielin & Nodus Ranvier terhadap Kecepatan Konduksi Impuls",
+                q: "Dalam sistem saraf manusia terdapat dua jenis serabut akson, yaitu akson bermielin (kecepatan rambat impuls hingga 100 m/s) dan akson tidak bermielin (kecepatan rambat impuls hanya sekitar 1–2 m/s). Jelaskan hubungan antara struktur Selubung Mielin, Sel Schwann, dan Nodus Ranvier dalam menciptakan mekanisme konduksi saltatori sehingga impuls dapat merambat puluhan kali lebih cepat!",
+                diketahui: "• Akson bermielin: kecepatan impuls hingga 100 m/s.\n• Akson tidak bermielin: kecepatan impuls 1–2 m/s.",
+                konsep: "Selubung mielin bersifat isolator listrik, sedangkan Nodus Ranvier merupakan celah terbuka tempat terjadinya pertukaran ion Na⁺ dan K⁺.",
+                langkah: "1. Peran Sel Schwann & Selubung Mielin:\n   • Sel Schwann melilit akson membentuk selubung mielin yang kaya lemak fosfolipid.\n   • Karena lemak merupakan isolator listrik yang mencegah kebocoran arus ion melintasi membran akson, potensial aksi tidak dapat terbentuk di sepanjang bagian yang tertutup mielin.\n\n2. Peran Nodus Ranvier & Konduksi Saltatori:\n   • Di antara segmen selubung mielin terdapat celah terbuka yang disebut Nodus Ranvier, tempat saluran ion Na⁺ dan K⁺ terkonsentrasi sangat padat.\n   • Akibatnya, gelombang depolarisasi (impuls listrik) meloncat cepat dari satu Nodus Ranvier ke Nodus Ranvier berikutnya. Mekanisme loncatan impuls ini disebut konduksi saltatori (saltare = meloncat), yang menghemat energi sel sekaligus mempercepat rambat impuls hingga 50–100 kali lipat.",
+                akhir: "Selubung mielin berfungsi sebagai isolator sehingga impuls listrik meloncat antar Nodus Ranvier (konduksi saltatori), mempercepat hantaran impuls hingga 100 m/s"
+            },
+            {
+                num: 5,
+                topic: "Mekanisme Gangguan Transmisi Sinapsis Akibat Zat Psikoaktif / Neurotoksin",
+                q: "Zat psikoaktif golongan depresan (seperti alkohol dosis tinggi) dan golongan stimulan (seperti nikotin atau amfetamin) bekerja langsung memengaruhi proses penghantaran impuls pada celah sinapsis. Jelaskan secara runtut mekanisme normal penghantaran impuls di celah sinapsis, kemudian jelaskan bagaimana zat depresan dan zat stimulan mengacaukan proses tersebut!",
+                diketahui: "• Lokasi kerja zat psikoaktif: Celah sinapsis antar neuron.\n• Dua kelompok zat: Depresan (alkohol) dan Stimulan (nikotin/amfetamin).",
+                konsep: "Transmisi sinapsis bergantung pada pelepasan neurotransmitter dari vesikel prasinapsis dan pengikatannya pada reseptor pascasinapsis.",
+                langkah: "1. Mekanisme Normal Transmisi Impuls di Sinapsis:\n   • Impuls listrik tiba di tombol terminal akson (prasinapsis) → memicu vesikel sinaptik melebur ke membran dan melepaskan neurotransmitter (misal asetilkolin/dopamin) ke celah sinapsis → neurotransmitter menempel pada reseptor dendrit pascasinapsis → membangkitkan impuls listrik baru pada neuron berikutnya.\n\n2. Pengaruh Zat Depresan (Misalnya Alkohol):\n   • Zat depresan menghambat pelepasan neurotransmitter perangsang sekaligus meningkatkan aktivitas neurotransmitter penghambat (GABA), sehingga transmisi impuls melambat, refleks tubuh menurun, dan koordinasi gerak terganggu.\n\n3. Pengaruh Zat Stimulan (Misalnya Nikotin / Amfetamin):\n   • Zat stimulan memaksa pelepasan neurotransmitter (seperti dopamin dan norepinefrin) secara berlebihan dan menghambat penyerapan kembalinya (reuptake), sehingga neuron pascasinapsis terus terangsang secara berlebihan, memicu ketergantungan (adiksi), dan merusak reseptor sinapsis.",
+                akhir: "Depresan menghambat pelepasan neurotransmitter sehingga impuls melambat; Stimulan memicu banjir neurotransmitter berlebih di celah sinapsis sehingga merusak keseimbangan saraf"
+            }
+        ];
+
+        function renderExamples() {
+            const container = document.getElementById('examples-container');
+            container.innerHTML = examplesData.map((ex, idx) => `
+                <div class="ex-card">
+                    <div class="ex-head">
+                        <span class="ex-num">Contoh Soal #${ex.num}</span>
+                        <span class="ex-topic">${ex.topic}</span>
+                    </div>
+                    <p class="ex-q-text">${ex.q}</p>
+                    <button class="btn-sol" id="btn-sol-${idx}" onclick="toggleExample(${idx})">
+                        👁️ Tampilkan Pembahasan
+                    </button>
+                    <div class="ex-sol-box" id="sol-box-${idx}">
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Diketahui / Identifikasi Masalah:</span>\n${ex.diketahui}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Konsep Kunci:</span>\n${ex.konsep}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Langkah Analisis:</span>\n${ex.langkah}</div>
+                        <div class="sol-step"><span class="sol-lbl">Kesimpulan Jawaban:</span> <span class="final-ans-pill">${ex.akhir}</span></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleExample(idx) {
+            const box = document.getElementById(`sol-box-${idx}`);
+            const btn = document.getElementById(`btn-sol-${idx}`);
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? '🙈 Sembunyikan Pembahasan' : '👁️ Tampilkan Pembahasan';
+        }
+
+        let allExamplesVisible = false;
+        function toggleAllExamples() {
+            allExamplesVisible = !allExamplesVisible;
+            document.getElementById('btn-toggle-all-ex').textContent = allExamplesVisible ? 'Sembunyikan Semua Pembahasan' : 'Tampilkan Semua Pembahasan';
+            examplesData.forEach((_, idx) => {
+                const box = document.getElementById(`sol-box-${idx}`);
+                const btn = document.getElementById(`btn-sol-${idx}`);
+                if (allExamplesVisible) {
+                    box.classList.add('open');
+                    btn.textContent = '🙈 Sembunyikan Pembahasan';
+                } else {
+                    box.classList.remove('open');
+                    btn.textContent = '👁️ Tampilkan Pembahasan';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 6. TAB 4 - LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR PILIHAN GANDA A-D)
+        // =========================================================================
+        const originalQuizData = [
+            {
+                id: 1,
+                q: "Perhatikan gambar struktur sel saraf (neuron) bermielin di bawah ini!\nBagian yang ditunjuk oleh huruf X dan huruf Y secara berturut-turut berfungsi untuk...",
+                svg: `
+                    <svg viewBox="0 0 470 115" width="100%" height="110">
+                        <path d="M 62 58 L 32 35 M 62 58 L 28 58 M 62 58 L 32 82" stroke="#2563eb" stroke-width="2.5"/>
+                        <circle cx="82" cy="58" r="18" fill="#1d4ed8"/>
+                        <circle cx="82" cy="58" r="7" fill="#fef08a"/>
+                        <line x1="100" y1="58" x2="380" y2="58" stroke="#d97706" stroke-width="4"/>
+                        <rect x="125" y="47" width="48" height="22" rx="9" fill="#0d9488"/>
+                        <rect x="190" y="47" width="48" height="22" rx="9" fill="#0d9488"/>
+                        <rect x="255" y="47" width="48" height="22" rx="9" fill="#0d9488"/>
+                        <path d="M 380 58 L 415 38 M 380 58 L 420 58 M 380 58 L 415 78" stroke="#d97706" stroke-width="2.5"/>
+
+                        <line x1="42" y1="42" x2="42" y2="18" stroke="#1e3a8a" stroke-width="1.2"/>
+                        <text x="42" y="14" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="bold">X (Dendrit)</text>
+
+                        <line x1="181" y1="58" x2="181" y2="95" stroke="#b45309" stroke-width="1.2"/>
+                        <text x="181" y="107" text-anchor="middle" fill="#b45309" font-size="11" font-weight="bold">Y (Nodus Ranvier)</text>
+                    </svg>
+                `,
+                opts: [
+                    "X menghantarkan impuls menjauhi badan sel; Y menghasilkan neurotransmitter di sinapsis",
+                    "X menerima impuls dan menghantarkannya menuju badan sel; Y mempercepat rambat impuls melalui loncatan (konduksi saltatori)",
+                    "X mengatur metabolisme sel saraf; Y melindungi akson dari benturan fisik",
+                    "X menghubungkan neuron sensorik dan motorik; Y memperlambat aliran impuls listrik"
+                ],
+                ans: 1,
+                exp: "Huruf X adalah Dendrit yang berfungsi menerima rangsangan dan menghantarkannya menuju badan sel. Huruf Y adalah Nodus Ranvier (celah antar selubung mielin) yang mempercepat jalannya impuls listrik melalui loncatan (konduksi saltatori)."
+            },
+            {
+                id: 2,
+                q: "Saat seorang siswa tidak sengaja menginjak pecahan duri tajam di halaman sekolah, reseptor nyeri di telapak kaki segera mendeteksi rangsangan tersebut. Jenis sel saraf yang bertugas menghantarkan impuls dari reseptor kulit telapak kaki menuju ke sumsum tulang belakang adalah...",
+                opts: [
+                    "Neuron motorik (eferen)",
+                    "Neuron sensorik (aferen)",
+                    "Interneuron (konektor)",
+                    "Sel Schwann"
+                ],
+                ans: 1,
+                exp: "Neuron sensorik (aferen) berfungsi menghantarkan impuls saraf dari alat indra/reseptor menuju ke Sistem Saraf Pusat (otak atau sumsum tulang belakang)."
+            },
+            {
+                id: 3,
+                q: "Pada mekanisme penghantaran impuls melalui celah sinapsis, impuls listrik yang tiba di tombol terminal akson prasinapsis akan diteruskan ke dendrit neuron pascasinapsis melalui perantara senyawa kimia yang dilepaskan dari vesikel sinaptik. Senyawa kimia penghantar impuls tersebut adalah...",
+                opts: [
+                    "Hemoglobin",
+                    "Neurotransmitter (seperti asetilkolin)",
+                    "Selulosa",
+                    "Klorofil"
+                ],
+                ans: 1,
+                exp: "Celah sinapsis memisahkan neuron prasinapsis dan pascasinapsis sehingga impuls dihantarkan secara kimiawi menggunakan neurotransmitter (seperti asetilkolin, dopamin, atau serotonin)."
+            },
+            {
+                id: 4,
+                q: "Perhatikan pernyataan berikut mengenai struktur penampang melintang Sumsum Tulang Belakang (Medula Spinalis):\n(1) Bagian luarnya berwarna putih (substansi alba) karena tersusun atas serabut akson bermielin\n(2) Bagian dalamnya berwarna kelabu (substansi grisea) berbentuk seperti huruf H atau kupu-kupu\n(3) Substansi kelabu di bagian dalam tersusun atas badan sel interneuron dan neuron motorik\n(4) Berfungsi sebagai pusat pengendalian kecerdasan, memori, dan penglihatan sadar\nPernyataan yang TEPAT mengenai Medula Spinalis ditunjukkan oleh nomor...",
+                opts: [
+                    "(1), (2), dan (3)",
+                    "(1), (2), dan (4)",
+                    "(1), (3), dan (4)",
+                    "(2), (3), dan (4)"
+                ],
+                ans: 0,
+                exp: "Pernyataan (1), (2), dan (3) benar tentang medula spinalis. Pernyataan (4) salah karena pusat kecerdasan, memori, dan penglihatan sadar berada di Korteks Otak Besar (Serebrum), bukan di medula spinalis."
+            },
+            {
+                id: 5,
+                q: "Seorang atlet senam lantai mampu melakukan gerakan melompat, berputar di udara, dan mendarat dengan kedua kaki tetap seimbang tanpa terjatuh. Bagian otak yang paling berperan dalam mengatur keseimbangan tubuh dan koordinasi gerakan otot halus tersebut adalah...",
+                opts: [
+                    "Lobus Oksipital",
+                    "Serebelum (Otak Kecil)",
+                    "Medula Oblongata",
+                    "Hipotalamus"
+                ],
+                ans: 1,
+                exp: "Serebelum (otak kecil) merupakan pusat pengaturan keseimbangan tubuh, postur, serta koordinasi gerakan otot rangka yang presisi."
+            },
+            {
+                id: 6,
+                q: "Perhatikan skema lintasan impuls saraf berikut ini:\nKilatan cahaya senter → Retina mata → Saraf optik → [ X ] → Saraf okulomotor → Otot iris mata berkontraksi (pupil mengecil).\nBagian sistem saraf pusat yang ditunjuk oleh huruf [ X ] pada refleks pupil tersebut adalah...",
+                opts: [
+                    "Sumsum tulang belakang segmen lumbal",
+                    "Batang otak (otak tengah)",
+                    "Korteks serebrum lobus frontal",
+                    "Serebelum"
+                ],
+                ans: 1,
+                exp: "Refleks pupil (mengecilnya pupil saat terkena cahaya terang) merupakan gerak refleks kranial yang pusat integrasinya terletak di Batang Otak (Otak Tengah)."
+            },
+            {
+                id: 7,
+                q: "Perbedaan mendasar antara jalur impuls pada gerak sadar dan gerak refleks spinal adalah...",
+                opts: [
+                    "Gerak sadar tidak melibatkan neuron motorik, sedangkan gerak refleks melibatkan neuron motorik",
+                    "Pada gerak sadar impuls diolah terlebih dahulu di korteks otak besar (serebrum), sedangkan pada gerak refleks spinal impuls langsung diolah di sumsum tulang belakang (medula spinalis)",
+                    "Gerak refleks hanya terjadi pada otot polos jantung, sedangkan gerak sadar hanya pada kelenjar",
+                    "Gerak sadar berlangsung lebih cepat dibandingkan gerak refleks spinal"
+                ],
+                ans: 1,
+                exp: "Gerak sadar melewati pengolahan kesadaran di korteks serebrum (otak besar), sedangkan gerak refleks spinal memiliki lintasan pendek yang langsung diolah di sumsum tulang belakang sehingga jauh lebih cepat."
+            },
+            {
+                id: 8,
+                q: "Ketika seseorang berlari dikejar anjing galak, sistem saraf otonom simpatik segera aktif mempersiapkan tubuh menghadapi situasi darurat. Respons fisiologis yang tepat akibat kerja saraf simpatik adalah...",
+                opts: [
+                    "Denyut jantung melambat, pupil mata mengecil, dan gerak peristaltik usus meningkat",
+                    "Denyut jantung dipercepat, saluran bronkus melebar, dan pupil mata melebar",
+                    "Tekanan darah menurun drastis dan sekresi air liur meningkat pesat",
+                    "Otot kandung kemih berkontraksi kuat untuk mengeluarkan urine"
+                ],
+                ans: 1,
+                exp: "Saraf Simpatik aktif pada situasi siaga/darurat (fight-or-flight) dengan cara mempercepat denyut jantung, melebarkan bronkus untuk menambah pasokan O₂, melebarkan pupil mata, dan menghambat pencernaan."
+            },
+            {
+                id: 9,
+                q: "Otak dan sumsum tulang belakang dilindungi oleh tiga lapisan selaput meninges. Urutan lapisan selaput meninges dari lapisan PALING LUAR (melekat pada tulang tengkorak) ke lapisan PALING DALAM (menempel pada permukaan otak) adalah...",
+                opts: [
+                    "Piamater — Arakhnoid — Duramater",
+                    "Duramater — Arakhnoid — Piamater",
+                    "Arakhnoid — Duramater — Piamater",
+                    "Duramater — Piamater — Arakhnoid"
+                ],
+                ans: 1,
+                exp: "Urutan selaput meninges dari luar ke dalam adalah Duramater (terluar & kuat), Arakhnoid (tengah, di bawahnya berisi cairan serebrospinal), dan Piamater (terdalam & kaya pembuluh darah)."
+            },
+            {
+                id: 10,
+                q: "Seorang pasien lanjut usia didiagnosis menderita penyakit Parkinson dengan gejala tangan gemetar (tremor) saat beristirahat, otot terasa kaku, dan gerakan melambat. Kelainan sistem saraf ini disebabkan oleh...",
+                opts: [
+                    "Pecahnya pembuluh darah arteri di lobus oksipital otak besar",
+                    "Berkurangnya produksi neurotransmitter dopamin akibat degenerasi sel saraf di otak tengah",
+                    "Infeksi bakteri pada selaput meninges yang menyebabkan peradangan akut",
+                    "Infeksi virus yang merusak seluruh reseptor rasa nyeri pada kulit jari"
+                ],
+                ans: 1,
+                exp: "Penyakit Parkinson terjadi akibat degenerasi neuron penghasil neurotransmitter dopamin di substansia nigra (otak tengah) yang berperan mengatur kelancaran gerakan otot."
+            }
+        ];
+
+        let quizData = JSON.parse(JSON.stringify(originalQuizData));
+        let userChoices = new Array(quizData.length).fill(null);
+        let quizGraded = false;
+
+        function shuffleQuiz() {
+            const cloned = JSON.parse(JSON.stringify(originalQuizData));
+            for (let i = cloned.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [cloned[i], cloned[j]] = [cloned[j], cloned[i]];
+            }
+            quizData = cloned;
+            resetQuiz(true);
+        }
+
+        function renderJumpBar() {
+            const bar = document.getElementById('q-jump-bar');
+            const dots = quizData.map((q, idx) => {
+                let cls = 'q-dot';
+                if (!quizGraded) {
+                    if (userChoices[idx] !== null) cls += ' answered';
+                } else {
+                    cls += userChoices[idx] === q.ans ? ' ok' : ' bad';
+                }
+                return `<button class="${cls}" onclick="jumpToQ(${idx})">${idx + 1}</button>`;
+            }).join('');
+
+            bar.innerHTML = `
+                <div class="q-dots-wrap">
+                    <span style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-right: 0.3rem;">Navigasi Nomor:</span>
+                    ${dots}
+                </div>
+                <button class="btn-shuffle" onclick="shuffleQuiz()" title="Acak ulang urutan 10 soal">🔀 Acak Urutan Soal</button>
+            `;
+        }
+
+        function jumpToQ(idx) {
+            const el = document.getElementById(`quiz-item-${idx}`);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-list-container');
+            const letters = ['A', 'B', 'C', 'D'];
+
+            container.innerHTML = quizData.map((item, qIdx) => {
+                const chosen = userChoices[qIdx];
+
+                return `
+                    <div class="quiz-card" id="quiz-item-${qIdx}">
+                        <div class="quiz-top">
+                            <div class="quiz-num-label">
+                                <span>${qIdx + 1}</span>
+                                Butir Soal Nomor ${qIdx + 1}
+                            </div>
+                            ${chosen !== null && !quizGraded ? '<span style="font-size: 0.74rem; font-weight: 700; color: #0f766e;">✓ Terpilih</span>' : ''}
+                        </div>
+                        <p class="quiz-q">${item.q}</p>
+                        ${item.svg ? `<div class="quiz-svg-box">${item.svg}</div>` : ''}
+                        <div class="opts-col">
+                            ${item.opts.map((optStr, oIdx) => {
+                                let cls = 'opt-btn';
+                                let badge = '';
+
+                                if (!quizGraded) {
+                                    if (chosen === oIdx) cls += ' selected';
+                                } else {
+                                    if (oIdx === item.ans) {
+                                        cls += ' correct';
+                                        badge = '✅ Kunci Jawaban';
+                                    } else if (chosen === oIdx && chosen !== item.ans) {
+                                        cls += ' wrong';
+                                        badge = '❌ Jawabanmu';
+                                    }
+                                }
+
+                                return `
+                                    <button class="${cls}" onclick="pickOption(${qIdx}, ${oIdx})" ${quizGraded ? 'disabled' : ''}>
+                                        <span class="opt-left">
+                                            <span class="opt-letter">${letters[oIdx]}</span>
+                                            <span>${optStr}</span>
+                                        </span>
+                                        ${badge ? `<span style="font-size: 0.78rem; font-weight: 800; white-space: nowrap;">${badge}</span>` : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${quizGraded ? `
+                            <div class="quiz-exp ${chosen === item.ans ? 'is-ok' : ''}">
+                                <strong>${chosen === item.ans ? '🎉 Jawaban Benar!' : `💡 Kunci Jawaban: ${letters[item.ans]} • Pembahasan:`}</strong><br>
+                                ${item.exp}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            const doneCount = userChoices.filter(x => x !== null).length;
+            document.getElementById('quiz-progress-lbl').textContent = `${doneCount} / 10`;
+            renderJumpBar();
+        }
+
+        function pickOption(qIdx, oIdx) {
+            if (quizGraded) return;
+            userChoices[qIdx] = oIdx;
+            document.getElementById('quiz-warn').style.display = 'none';
+            renderQuiz();
+        }
+
+        function gradeQuiz() {
+            const firstUnanswered = userChoices.findIndex(x => x === null);
+            if (firstUnanswered !== -1) {
+                const warn = document.getElementById('quiz-warn');
+                warn.style.display = 'block';
+                warn.textContent = `⚠️ Soal nomor ${firstUnanswered + 1} belum dijawab. Silakan lengkapi seluruh 10 butir soal terlebih dahulu!`;
+                jumpToQ(firstUnanswered);
+                const card = document.getElementById(`quiz-item-${firstUnanswered}`);
+                card.style.borderColor = '#d97706';
+                setTimeout(() => { card.style.borderColor = '#e2e8f0'; }, 2000);
+                return;
+            }
+
+            quizGraded = true;
+            let rightCount = 0;
+            quizData.forEach((item, idx) => {
+                if (userChoices[idx] === item.ans) rightCount++;
+            });
+
+            const wrongCount = quizData.length - rightCount;
+            const totalScore = rightCount * 10;
+
+            const nama = document.getElementById('siswa-nama').value.trim() || 'Siswa Kelas IX';
+            const kelas = document.getElementById('siswa-kelas').value || '-';
+            const absen = document.getElementById('siswa-absen').value.trim() || '-';
+
+            document.getElementById('result-score').textContent = totalScore;
+            document.getElementById('result-student').textContent = `Nama Lengkap: ${nama}  |  Kelas: ${kelas}  |  No. Absen: ${absen}`;
+            document.getElementById('result-stats').textContent = `✅ Jawaban Benar: ${rightCount} soal   •   ❌ Jawaban Salah: ${wrongCount} soal`;
+
+            let predikat = 'Predikat: Perlu Bimbingan';
+            if (totalScore >= 90) predikat = '🏆 Predikat: Sangat Baik';
+            else if (totalScore >= 80) predikat = '🌟 Predikat: Baik';
+            else if (totalScore >= 70) predikat = '📘 Predikat: Cukup';
+            else predikat = '🧭 Predikat: Perlu Bimbingan';
+
+            document.getElementById('result-predikat').textContent = predikat;
+            document.getElementById('result-banner').classList.add('show');
+            document.getElementById('btn-submit-eval').disabled = true;
+
+            renderQuiz();
+            document.getElementById('result-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetQuiz(keepShuffled) {
+            if (!keepShuffled) {
+                quizData = JSON.parse(JSON.stringify(originalQuizData));
+            }
+            userChoices = new Array(quizData.length).fill(null);
+            quizGraded = false;
+            document.getElementById('result-banner').classList.remove('show');
+            document.getElementById('quiz-warn').style.display = 'none';
+            document.getElementById('btn-submit-eval').disabled = false;
+            renderQuiz();
+            if (!keepShuffled) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // =========================================================================
+        // 7. INISIALISASI HALAMAN SAAT DIMUAT
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            renderAccordion();
+            updateReflexUI();
+            renderBrainMap();
+            renderNeuroChallenge();
+            renderExamples();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
